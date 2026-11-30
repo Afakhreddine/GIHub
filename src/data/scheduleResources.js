@@ -3244,6 +3244,26 @@ const scheduleResources = {
         "url": "https://pubmed.ncbi.nlm.nih.gov/36727674/",
         "status": "approved",
         "sourceRepository": "clinical-guidelines-repository"
+      },
+      {
+        "org": "AASLD",
+        "year": "2025",
+        "month": "Nov",
+        "topic": "December 2026 lecture",
+        "title": "Semaglutide therapy for metabolic dysfunction–associated steatohepatitis: November 2025 updates to AASLD Practice Guidance",
+        "summary": "Updated AASLD selection, safety and monitoring recommendations for semaglutide in noncirrhotic MASH with F2–F3 fibrosis; builds on the 2023 NAFLD/MASLD guidance.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41201884/",
+        "status": "candidate"
+      },
+      {
+        "org": "EASL-EASD-EASO",
+        "year": "2026",
+        "month": "Sep",
+        "topic": "December 2026 lecture",
+        "title": "EASL-EASD-EASO guidance on the use of resmetirom and semaglutide as MASH-targeted therapy",
+        "summary": "Joint European MASH drug-therapy update: select noncirrhotic F2–F3 candidates, individualize between resmetirom and semaglutide, and monitor response; journal issue Dec 2026, online Sep 2026.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42805503/",
+        "status": "candidate"
       }
     ],
     "newsAndArticles": [
@@ -3291,13 +3311,49 @@ const scheduleResources = {
         "type": "Guideline",
         "status": "approved",
         "addedBy": "published-weekly-reuse"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Efficacy and safety of efinopegdutide in adults with metabolic dysfunction-associated steatohepatitis and stage 2-3 fibrosis: a phase 2b, randomised, placebo-controlled study",
+        "oneLineSummary": "Phase 2b trial in 386 randomized adults with F2–F3 MASH: 52-week MASH resolution was 56–63% across efinopegdutide doses vs 13% placebo; the 10-mg dose had more discontinuations. Histology is a surrogate, not a proven liver-outcome benefit.",
+        "doi": "",
+        "pmid": "43003105",
+        "source": "The Lancet",
+        "sourceRepository": "targeted-online-pull",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43003105/",
+        "date": "Nov 2026",
+        "topic": "MASH/MASLD",
+        "type": "Research",
+        "relevanceScore": 10,
+        "relevanceReason": "Original PubMed record verified for this lecture topic; editorial approval required.",
+        "status": "candidate",
+        "addedBy": "hermes-december-source-curation",
+        "addedAt": "2026-11-30"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Phase 3 Trial of Semaglutide in Metabolic Dysfunction–Associated Steatohepatitis",
+        "oneLineSummary": "ESSENCE interim histology analysis of the first 800 participants: 72-week MASH resolution 62.9% vs 34.3% and fibrosis improvement 36.8% vs 22.4% (semaglutide vs placebo). Long-term clinical outcomes remain pending.",
+        "doi": "",
+        "pmid": "40305708",
+        "source": "New England Journal of Medicine",
+        "sourceRepository": "targeted-online-pull",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40305708/",
+        "date": "Jun 2025",
+        "topic": "MASH/MASLD",
+        "type": "Research",
+        "relevanceScore": 10,
+        "relevanceReason": "Original PubMed record verified for this lecture topic; editorial approval required.",
+        "status": "candidate",
+        "addedBy": "hermes-december-source-curation",
+        "addedAt": "2026-11-30"
       }
     ],
     "quiz": [],
     "resourceStatus": "pending",
     "quizStatus": "pending-source-pdfs",
     "quizSourcePdfs": [],
-    "resourceNotes": "Existing Clinical Guidelines and previously published Weekly/Archive articles are approved. New source candidates remain in Schedule Review; quiz awaits original source PDFs."
+    "resourceNotes": "Verified live library and previously published Weekly/Archive cards are public; new guidelines and targeted articles are held for Schedule Review. Quiz awaits original source PDFs."
   },
   "acute-liver-failure": {
     "guidelines": [
@@ -3324,14 +3380,61 @@ const scheduleResources = {
         "url": "https://pubmed.ncbi.nlm.nih.gov/37377263/",
         "status": "approved",
         "sourceRepository": "clinical-guidelines-repository"
+      },
+      {
+        "org": "EASL",
+        "year": "2017",
+        "month": "May",
+        "topic": "December 2026 lecture",
+        "title": "EASL Clinical Practical Guidelines on the Management of Acute (Fulminant) Liver Failure",
+        "summary": "2017 EASL ALF guidance with coagulopathy and encephalopathy in patients without pre-existing cirrhosis; distinct from EASL acute-on-chronic liver failure. Original society-hosted PDF.",
+        "url": "https://easl.eu/wp-content/uploads/2018/10/LiverFailure-English-report.pdf",
+        "status": "candidate"
       }
     ],
-    "newsAndArticles": [],
+    "newsAndArticles": [
+      {
+        "section": "News and Articles",
+        "title": "Plasma exchange for acute and acute-on-chronic liver failure: A systematic review and patient-level survival data meta-analysis",
+        "oneLineSummary": "Reconstructed time-to-event meta-analysis of 18 studies: ALF subgroup (9 studies, 617 patients) associated plasma exchange with improved transplant-free survival (HR 0.46, 95% CI 0.36–0.58); observational/heterogeneous evidence and ACLF must be appraised separately.",
+        "doi": "",
+        "pmid": "43064247",
+        "source": "Annals of Hepatology",
+        "sourceRepository": "targeted-online-pull",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43064247/",
+        "date": "Nov 2026",
+        "topic": "Acute Liver Failure",
+        "type": "Systematic Review",
+        "relevanceScore": 10,
+        "relevanceReason": "Original PubMed record verified for this lecture topic; editorial approval required.",
+        "status": "candidate",
+        "addedBy": "hermes-december-source-curation",
+        "addedAt": "2026-11-30"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Transplant-free survival in acute liver failure patients receiving MARS®, plasma exchange or no liver support. A real-life 21-year retrospective cohort study in a referral center",
+        "oneLineSummary": "Single-center historical ALF cohort (199 patients): high-volume plasma exchange was associated with day-21 transplant-free survival 55.6% vs 38.1% controls; nonconcurrent groups and confounding limit causal inference. Published correction should be read alongside it.",
+        "doi": "",
+        "pmid": "40856943",
+        "source": "Annals of Intensive Care",
+        "sourceRepository": "targeted-online-pull",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40856943/",
+        "date": "Aug 2025",
+        "topic": "Acute Liver Failure",
+        "type": "Research",
+        "relevanceScore": 10,
+        "relevanceReason": "Original PubMed record verified for this lecture topic; editorial approval required.",
+        "status": "candidate",
+        "addedBy": "hermes-december-source-curation",
+        "addedAt": "2026-11-30"
+      }
+    ],
     "quiz": [],
     "resourceStatus": "pending",
     "quizStatus": "pending-source-pdfs",
     "quizSourcePdfs": [],
-    "resourceNotes": "Existing Clinical Guidelines and previously published Weekly/Archive articles are approved. New source candidates remain in Schedule Review; quiz awaits original source PDFs."
+    "resourceNotes": "Verified live library and previously published Weekly/Archive cards are public; new guidelines and targeted articles are held for Schedule Review. Quiz awaits original source PDFs."
   },
   "guyana-recap": {
     "guidelines": [],
@@ -3366,6 +3469,36 @@ const scheduleResources = {
         "url": "https://pubmed.ncbi.nlm.nih.gov/40072510/",
         "status": "approved",
         "sourceRepository": "clinical-guidelines-repository"
+      },
+      {
+        "org": "ACS",
+        "year": "2026",
+        "month": "May",
+        "topic": "December 2026 lecture",
+        "title": "Colorectal cancer screening: An update to the American Cancer Society guideline, 2026",
+        "summary": "ACS 2026 average-risk screening update: start at 45; blood tests are nonpreferred and only for those who decline or do not complete preferred tests; positive noncolonoscopy tests require colonoscopy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42200680/",
+        "status": "candidate"
+      },
+      {
+        "org": "AGA",
+        "year": "2024",
+        "month": "Dec",
+        "topic": "December 2026 lecture",
+        "title": "Screening and surveillance in patients at high risk for gastric cancer",
+        "summary": "AGA expert clinical practice update (2025 journal issue; society page published Dec 24, 2024): considers endoscopic screening in selected high-risk U.S. groups, unlike blanket population screening.",
+        "url": "https://gastro.org/clinical-guidance/screening-and-surveillance-in-patients-at-high-risk-for-gastric-cancer/",
+        "status": "candidate"
+      },
+      {
+        "org": "ESGE-EHMSG-ESP",
+        "year": "2025",
+        "month": "Mar",
+        "topic": "December 2026 lecture",
+        "title": "Management of epithelial precancerous conditions and early neoplasia of the stomach (MAPS III): ESGE, EHMSG, ESP Guideline update 2025",
+        "summary": "European MAPS III recommendations for high-risk-region gastric screening, endoscopic staging and surveillance; population recommendations are region-specific, not U.S. policy.",
+        "url": "https://esge.com/management-of-epithelial-precancerous-conditions-and-early-neoplasia-of-the-stomach-maps-iii-esge-ehmsg-esp-guideline-update-2025/",
+        "status": "candidate"
       }
     ],
     "newsAndArticles": [
@@ -3473,13 +3606,49 @@ const scheduleResources = {
         "type": "Research",
         "status": "approved",
         "addedBy": "published-weekly-reuse"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Long-term effects of colonoscopy screening on colorectal cancer incidence and mortality: a multicountry, population-based randomised controlled trial",
+        "oneLineSummary": "NordICC 13-year intention-to-screen follow-up (84,583 randomized): colorectal cancer incidence 1.46% vs 1.80% (RR 0.81), but colorectal-cancer mortality difference was not statistically established (RR 0.88, 95% CI 0.68–1.08).",
+        "doi": "",
+        "pmid": "42102826",
+        "source": "The Lancet",
+        "sourceRepository": "targeted-online-pull",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42102826/",
+        "date": "May 2026",
+        "topic": "GI Tract Cancers and Screening",
+        "type": "Research",
+        "relevanceScore": 10,
+        "relevanceReason": "Original PubMed record verified for this lecture topic; editorial approval required.",
+        "status": "candidate",
+        "addedBy": "hermes-december-source-curation",
+        "addedAt": "2026-11-30"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Colonoscopy versus biennial FIT screening: a post hoc sustained-strategy analysis of the COLONPREV Trial",
+        "oneLineSummary": "Post-hoc weighted per-protocol analysis of 17,270 screening initiators: estimated 10-year CRC incidence 0.80% FIT vs 0.86% colonoscopy; residual confounding and imprecise CRC mortality comparison limit interpretation.",
+        "doi": "",
+        "pmid": "42270316",
+        "source": "Gut",
+        "sourceRepository": "targeted-online-pull",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42270316/",
+        "date": "Jun 2026",
+        "topic": "GI Tract Cancers and Screening",
+        "type": "Research",
+        "relevanceScore": 10,
+        "relevanceReason": "Original PubMed record verified for this lecture topic; editorial approval required.",
+        "status": "candidate",
+        "addedBy": "hermes-december-source-curation",
+        "addedAt": "2026-11-30"
       }
     ],
     "quiz": [],
     "resourceStatus": "pending",
     "quizStatus": "pending-source-pdfs",
     "quizSourcePdfs": [],
-    "resourceNotes": "Existing Clinical Guidelines and previously published Weekly/Archive articles are approved. New source candidates remain in Schedule Review; quiz awaits original source PDFs."
+    "resourceNotes": "Verified live library and previously published Weekly/Archive cards are public; new guidelines and targeted articles are held for Schedule Review. Quiz awaits original source PDFs."
   },
   "liver-board-review": {
     "guidelines": [],

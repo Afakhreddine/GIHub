@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import scheduleResources from "../src/data/scheduleResources.js";
 import { CALENDAR_EVENTS } from "../src/scheduleConfig.js";
 import { hasApprovedScheduleQuiz, sanitizeScheduleResourceForPublic } from "../src/scheduleResourcesModel.js";
+import { flattenScheduleReviewItems } from "../src/scheduleReviewModel.js";
 
 const clickableEvents = CALENDAR_EVENTS.filter(event => event.slug);
 
@@ -41,6 +42,19 @@ test("December publishes exact existing library guidelines and previously publis
   }
   assert.ok(scheduleResources["acute-liver-failure"].guidelines.every(item => !/acute-on-chronic/i.test(item.title)));
   assert.deepEqual(sanitizeScheduleResourceForPublic(scheduleResources["mash-masld"]).quiz, []);
+});
+
+test("December queues only genuinely new guidelines and targeted articles while publishing existing readings", () => {
+  const queue = flattenScheduleReviewItems(scheduleResources);
+  assert.equal(queue.length, 12);
+  assert.deepEqual(queue.reduce((counts, item) => ({ ...counts, [item.kind]: counts[item.kind] + 1 }), { Guideline: 0, "News and Articles": 0 }), { Guideline: 6, "News and Articles": 6 });
+  assert.ok(queue.every(item => item.status === "candidate" && ["mash-masld", "acute-liver-failure", "gi-tract-cancers-screening"].includes(item.slug)));
+  assert.equal(sanitizeScheduleResourceForPublic(scheduleResources["mash-masld"]).guidelines.length, 2);
+  assert.equal(sanitizeScheduleResourceForPublic(scheduleResources["mash-masld"]).newsAndArticles.length, 3);
+  assert.equal(sanitizeScheduleResourceForPublic(scheduleResources["acute-liver-failure"]).guidelines.length, 2);
+  assert.equal(sanitizeScheduleResourceForPublic(scheduleResources["acute-liver-failure"]).newsAndArticles.length, 0);
+  assert.equal(sanitizeScheduleResourceForPublic(scheduleResources["gi-tract-cancers-screening"]).guidelines.length, 2);
+  assert.equal(sanitizeScheduleResourceForPublic(scheduleResources["gi-tract-cancers-screening"]).newsAndArticles.length, 7);
 });
 
 test("Post-AASLD quiz identifies official meeting abstracts rather than an unverified speaker presentation", () => {
