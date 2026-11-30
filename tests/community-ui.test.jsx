@@ -58,7 +58,7 @@ test('a repository guideline has the same comment target on the Guidelines page 
 
 test('a current December Schedule lecture retains its discussion thread while readings are pending', async () => {
   const slug = 'mash-masld';
-  assert.deepEqual(scheduleResources[slug].guidelines, []);
+  assert.ok(scheduleResources[slug].guidelines.every(item => item.status === 'candidate'));
   const dom = new JSDOM('<div id="root"></div>', { url: `https://mygihub.com/schedule?lecture=${slug}` });
   const previous = { window: globalThis.window, document: globalThis.document, fetch: globalThis.fetch, IS_REACT_ACT_ENVIRONMENT: globalThis.IS_REACT_ACT_ENVIRONMENT };
   try {

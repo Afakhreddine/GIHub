@@ -26,6 +26,27 @@ test("all named topics have a public detail bundle without exposing unapproved c
   }
 });
 
+test("December clinical lecture resources are candidate-only and session recaps await speaker materials", () => {
+  const expected = { "mash-masld": [3, 2], "acute-liver-failure": [2, 2], "gi-tract-cancers-screening": [5, 2] };
+  for (const [slug, [guidelines, articles]] of Object.entries(expected)) {
+    const resource = scheduleResources[slug];
+    assert.equal(resource.guidelines.length, guidelines);
+    assert.equal(resource.newsAndArticles.length, articles);
+    assert.ok(resource.guidelines.every(item => item.status === "candidate" && item.url.startsWith("https://")));
+    assert.ok(resource.newsAndArticles.every(item => item.sourceRepository === "targeted-online-pull" && item.status === "candidate" && /^https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/\d+\/$/.test(item.url)));
+    assert.deepEqual(sanitizeScheduleResourceForPublic(resource).guidelines, []);
+    assert.deepEqual(sanitizeScheduleResourceForPublic(resource).newsAndArticles, []);
+    assert.deepEqual(resource.quiz, []);
+  }
+  assert.ok(scheduleResources["acute-liver-failure"].guidelines.every(item => !/acute-on-chronic/i.test(item.title)));
+  assert.ok(scheduleResources["gi-tract-cancers-screening"].guidelines.some(item => item.org === "ACG" && item.year === "2021" && /Colorectal Cancer Screening/.test(item.title)));
+  for (const slug of ["guyana-recap", "liver-board-review", "fellow-research-qi-update"]) {
+    const resource = scheduleResources[slug];
+    assert.deepEqual([resource.guidelines.length, resource.newsAndArticles.length, resource.quiz.length], [0, 0, 0]);
+    assert.equal(resource.quizStatus, "pending-session-materials");
+  }
+});
+
 test("Post-AASLD quiz identifies official meeting abstracts rather than an unverified speaker presentation", () => {
   const resource = scheduleResources["post-aasld-update"];
   assert.match(resource.resourceNotes, /2026 AASLD late-breaking abstracts/i);
