@@ -29,18 +29,18 @@ test("reader-suggested Weekly card has a distinct purple review treatment", () =
 });
 
 test("reader-suggested Schedule card is purple, reviewable, and hidden until approved", () => {
-  const suggested = { title:"Verified study", url:"https://pubmed.ncbi.nlm.nih.gov/12345678/", pmid:"12345678", sourceRepository:"community-suggestion", status:"candidate", suggestionId:"lead-123", matchStatus:"provisional", matchRank:1, matchCount:2, suggestedLecture:{ slug:"portal-hypertension", label:"Portal Hypertension", confidence:"moderate", reason:"Study aligns with the named lecture topic" }, relevanceReason:"Best-guess match to Portal Hypertension lecture" };
-  const resources = { "portal-hypertension":{ topic:"Portal Hypertension", guidelines:[], newsAndArticles:[suggested], quiz:[] } };
-  const reviewItems = flattenScheduleReviewItems(resources, new Set(["portal-hypertension"]));
+  const suggested = { title:"Verified study", url:"https://pubmed.ncbi.nlm.nih.gov/12345678/", pmid:"12345678", sourceRepository:"community-suggestion", status:"candidate", suggestionId:"lead-123", matchStatus:"provisional", matchRank:1, matchCount:2, suggestedLecture:{ slug:"mash-masld", label:"MASH/MASLD", confidence:"moderate", reason:"Study aligns with the named lecture topic" }, relevanceReason:"Best-guess match to MASH/MASLD lecture" };
+  const resources = { "mash-masld":{ topic:"MASH/MASLD", guidelines:[], newsAndArticles:[suggested], quiz:[] } };
+  const reviewItems = flattenScheduleReviewItems(resources, new Set(["mash-masld"]));
   assert.equal(reviewItems.length, 1);
   const html = renderToStaticMarkup(React.createElement(ScheduleReview, { resources }));
   assert.match(html, /Reader suggestion/);
   assert.match(html, /border-left:3px solid #b36df8/);
-  assert.match(html, /Best guess: Portal Hypertension \(moderate confidence\)/);
+  assert.match(html, /Best guess: MASH\/MASLD \(moderate confidence\)/);
   assert.match(html, /Best guess · option 1 of 2 · PMID 12345678 \(provisional match\)/);
-  assert.deepEqual(sanitizeScheduleResourceForPublic(resources["portal-hypertension"]).newsAndArticles, []);
-  assert.deepEqual(filterScheduleResourcesToApproved(resources, [reviewItems[0]])["portal-hypertension"].newsAndArticles.map(item => item.status), ["approved"]);
-  assert.deepEqual(filterScheduleResourcesToApproved(resources, [])["portal-hypertension"].newsAndArticles, []);
+  assert.deepEqual(sanitizeScheduleResourceForPublic(resources["mash-masld"]).newsAndArticles, []);
+  assert.deepEqual(filterScheduleResourcesToApproved(resources, [reviewItems[0]])["mash-masld"].newsAndArticles.map(item => item.status), ["approved"]);
+  assert.deepEqual(filterScheduleResourcesToApproved(resources, [])["mash-masld"].newsAndArticles, []);
 });
 
 test("Schedule reader suggestion does not inherit a targeted card's decision", () => {

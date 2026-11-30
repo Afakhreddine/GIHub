@@ -57,19 +57,19 @@ test("schedule review defaults to the current published schedule slugs", () => {
         { title:"Old September card", url:"https://example.com/old", sourceRepository:"targeted-online-pull" },
       ],
     },
-    "portal-hypertension": {
+    "mash-masld": {
       newsAndArticles:[
-        { title:"Pending November lecture card", url:"https://example.com/portal", sourceRepository:"targeted-online-pull" },
+        { title:"Pending December lecture card", url:"https://example.com/mash", sourceRepository:"targeted-online-pull" },
       ],
     },
-    "appendix-and-anus-pathology": {
+    "acute-liver-failure": {
       newsAndArticles:[
-        { title:"Current November card", url:"https://example.com/current", sourceRepository:"targeted-online-pull" },
+        { title:"Current December card", url:"https://example.com/current", sourceRepository:"targeted-online-pull" },
       ],
     },
   };
   const items = flattenScheduleReviewItems(resources);
-  assert.deepEqual(items.map(item => item.title), ["Pending November lecture card", "Current November card"]);
+  assert.deepEqual(items.map(item => item.title), ["Pending December lecture card", "Current December card"]);
 
 });
 
