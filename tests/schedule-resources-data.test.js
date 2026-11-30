@@ -16,9 +16,10 @@ test("all named topics have a public detail bundle without exposing unapproved c
     assert.ok(Array.isArray(resource.quiz), `${event.slug} should have a quiz slot`);
     const publicResource = sanitizeScheduleResourceForPublic(resource);
     assert.ok(publicResource.guidelines.every(item => item.status === "approved"), `${event.slug} must expose only approved guidelines`);
-    assert.equal(hasApprovedScheduleQuiz(resource), false, `${event.slug} quiz is pending verified source PDFs`);
-    assert.equal(publicResource.quiz.length, 0, `${event.slug} must not expose an invented quiz`);
-    assert.equal(resource.resourceStatus, "pending", `${event.slug} must disclose pending content`);
+    const decemberSourceQuiz = new Set(["mash-masld", "acute-liver-failure", "gi-tract-cancers-screening"]).has(event.slug);
+    assert.equal(hasApprovedScheduleQuiz(resource), decemberSourceQuiz, `${event.slug} source-PDF quiz readiness`);
+    assert.equal(publicResource.quiz.length, decemberSourceQuiz ? 10 : 0, `${event.slug} public quiz question count`);
+    assert.equal(resource.resourceStatus, decemberSourceQuiz ? "approved" : "pending", `${event.slug} content status`);
     assert.ok(
       publicResource.newsAndArticles.every(item => item.sourceRepository !== "targeted-online-pull" || item.status === "approved"),
       `${event.slug} public articles must not include unapproved targeted online-search cards`,
@@ -40,7 +41,23 @@ test("December publishes exact existing library guidelines and previously publis
     assert.ok(publicResource.newsAndArticles.every(item => item.status === "approved" && ["weekly", "weeklyArchive"].includes(item.sourceRepository)));
   }
   assert.ok(scheduleResources["acute-liver-failure"].guidelines.every(item => !/acute-on-chronic/i.test(item.title)));
-  assert.deepEqual(sanitizeScheduleResourceForPublic(scheduleResources["mash-masld"]).quiz, []);
+  for (const slug of Object.keys(counts)) {
+    const resource = scheduleResources[slug];
+    const publicQuiz = sanitizeScheduleResourceForPublic(resource).quiz;
+    assert.equal(resource.quizStatus, "repo-managed-complete");
+    assert.equal(resource.quizSourcePdfs.length, 1);
+    assert.equal(publicQuiz.length, 10);
+    assert.ok(new Set(publicQuiz.map(item => item.correct)).size > 1, `${slug} answer positions must vary`);
+    for (const question of publicQuiz) {
+      assert.equal(question.options.length, 4);
+      assert.equal(new Set(question.options).size, 4);
+      assert.match(question.correct, /^[A-D]$/);
+      assert.ok(question.explanation);
+      assert.ok(![question.question, question.explanation, question.hint, ...question.options].some(value => /\\\\(?:text|mu|ge|alpha|beta)|\$[^$]*\$/.test(value || "")), `${slug} must render without LaTeX`);
+    }
+  }
+  assert.match(scheduleResources["gi-tract-cancers-screening"].resourceNotes, /colorectal screening, not.*gastric/);
+  assert.match(scheduleResources["acute-liver-failure"].resourceNotes, /2011.*2023/);
 });
 
 test("Post-AASLD quiz identifies official meeting abstracts rather than an unverified speaker presentation", () => {
