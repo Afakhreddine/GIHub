@@ -3222,6 +3222,30 @@ const scheduleResources = {
   "mash-masld": {
     "guidelines": [
       {
+        "org": "AGA",
+        "year": "2026",
+        "month": "Mar",
+        "topic": "General GI",
+        "urgency": "High",
+        "title": "Clinical care pathway for the risk stratification and management of patients with MASLD",
+        "summary": "AGA guidance addressing Clinical care pathway for the risk stratification and management of patients with MASLD. Included in the repo-managed guideline library from society guidance pages with an item-level source link when available.",
+        "url": "https://gastro.org/clinical-guidance/clinical-care-pathway-for-the-risk-stratification-and-management-of-patients-with-masld/",
+        "status": "approved",
+        "sourceRepository": "clinical-guidelines-repository"
+      },
+      {
+        "org": "AASLD",
+        "year": "2023",
+        "month": "May",
+        "topic": "NAFLD/MASLD",
+        "urgency": "High",
+        "title": "AASLD Practice Guidance on the clinical assessment and management of nonalcoholic fatty liver disease",
+        "summary": "Comprehensive guidance on diagnosis and management of NAFLD emphasizing advances in noninvasive risk stratification and therapeutics.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36727674/",
+        "status": "approved",
+        "sourceRepository": "clinical-guidelines-repository"
+      },
+      {
         "org": "AASLD",
         "year": "2025",
         "month": "Nov",
@@ -3240,19 +3264,54 @@ const scheduleResources = {
         "summary": "Joint European MASH drug-therapy update: select noncirrhotic F2–F3 candidates, individualize between resmetirom and semaglutide, and monitor response; journal issue Dec 2026, online Sep 2026.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42805503/",
         "status": "candidate"
-      },
-      {
-        "org": "AGA",
-        "year": "2026",
-        "month": "Mar",
-        "topic": "December 2026 lecture",
-        "title": "Clinical care pathway for the risk stratification and management of patients with MASLD",
-        "summary": "AGA clinical care pathway (not a formal graded guideline): risk-based FIB-4 then VCTE/ELF stratification, lifestyle and metabolic management.",
-        "url": "https://gastro.org/clinical-guidance/clinical-care-pathway-for-the-risk-stratification-and-management-of-patients-with-masld/",
-        "status": "candidate"
       }
     ],
     "newsAndArticles": [
+      {
+        "section": "News and Articles",
+        "title": "Zabopegdutide ‘acts quickly,’ delivering MASH resolution, fibrosis improvement at 48 weeks",
+        "oneLineSummary": "In a 67-patient phase 2 trial, fibrosis improved without worsening MASH in 50.0% with zabopegdutide versus 15.8% with placebo (P=.03), while MASH resolved without worsening fibrosis in 62.5% versus 5.3% (P<.001). The dual GLP-1/glucagon agonist is promising but investigational; this is a small conference report without a peer-reviewed paper or verified direct study link, and longer-term safety and clinical outcomes remain unknown. Source verified; AI-assisted summary requires human review before merge.",
+        "doi": "",
+        "pmid": "",
+        "source": "healio.com / The Liver Meeting 2026 abstract",
+        "sourceRepository": "weekly",
+        "url": "https://www.healio.com/news/gastroenterology/20261125/zabopegdutide-acts-quickly-delivering-mash-resolution-fibrosis-improvement-at-48-weeks",
+        "date": "Nov 25, 2026",
+        "topic": "MASH",
+        "type": "Research",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Two antihypertensive classes tied to lower liver-event risk in MASLD",
+        "oneLineSummary": "Cardiovascular and renal indications remain primary because baseline-only exposure, elastography-based outcomes, tertiary-center selection, and residual confounding preclude a causal liver-benefit claim.",
+        "doi": "10.1016/j.cgh.2026.09.041",
+        "pmid": "",
+        "source": "news.gastro.org / Clinical Gastroenterology and Hepatology",
+        "sourceRepository": "weeklyArchive",
+        "url": "https://doi.org/10.1016/j.cgh.2026.09.041",
+        "date": "Nov 3, 2026",
+        "topic": "MASLD",
+        "type": "Research",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Global consensus updates MASLD risk stratification, treatment initiation, and response monitoring",
+        "oneLineSummary": "Special commentary from the Global NASH/MASH Council updates consensus recommendations for MASLD/MASH risk stratification, treatment initiation, and monitoring response.",
+        "doi": "10.1016/j.cgh.2026.03.030",
+        "pmid": "",
+        "source": "Clinical Gastroenterology and Hepatology",
+        "sourceRepository": "weeklyArchive",
+        "url": "https://doi.org/10.1016/j.cgh.2026.03.030",
+        "date": "Sep 2026",
+        "topic": "MASLD",
+        "type": "Guideline",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      },
       {
         "section": "News and Articles",
         "title": "Efficacy and safety of efinopegdutide in adults with metabolic dysfunction-associated steatohepatitis and stage 2-3 fibrosis: a phase 2b, randomised, placebo-controlled study",
@@ -3289,20 +3348,38 @@ const scheduleResources = {
         "addedBy": "hermes-december-source-curation",
         "addedAt": "2026-11-30"
       }
-    ], "quiz": [],
-    "resourceStatus": "pending", "quizStatus": "pending-source-pdfs", "quizSourcePdfs": []
+    ],
+    "quiz": [],
+    "resourceStatus": "pending",
+    "quizStatus": "pending-source-pdfs",
+    "quizSourcePdfs": [],
+    "resourceNotes": "Verified live library and previously published Weekly/Archive cards are public; new guidelines and targeted articles are held for Schedule Review. Quiz awaits original source PDFs."
   },
   "acute-liver-failure": {
     "guidelines": [
       {
         "org": "AASLD",
         "year": "2011",
-        "month": "",
-        "topic": "December 2026 lecture",
-        "title": "Management of Acute Liver Failure (revised AASLD position paper, 2011)",
-        "summary": "AASLD society page links the 2012 introduction to its revised 2011 position paper; not the 2024 acute-on-chronic liver-failure guidance. Addresses ALF diagnosis, supportive care, prognosis and transplantation.",
-        "url": "https://www.aasld.org/practice-guidelines/management-acute-liver-failure",
-        "status": "candidate"
+        "month": "March",
+        "topic": "Acute Liver Failure",
+        "urgency": "High",
+        "title": "The Management of Acute Liver Failure: Update 2011",
+        "summary": "Thorough update on acute liver failure management covering etiologies, diagnosis, therapies, intensive care management, and transplantation.",
+        "url": "https://www.aasld.org/sites/default/files/2023-03/Acute%20Liver%20Failure%20Update2011.pdf",
+        "status": "approved",
+        "sourceRepository": "clinical-guidelines-repository"
+      },
+      {
+        "org": "ACG",
+        "year": "2023",
+        "month": "July",
+        "topic": "Acute Liver Failure",
+        "urgency": "High",
+        "title": "ACG Clinical Guideline: Acute Liver Failure Guidelines",
+        "summary": "Updated guidelines for identification, treatment, and management of acute liver failure representing official ACG practice recommendations.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37377263/",
+        "status": "approved",
+        "sourceRepository": "clinical-guidelines-repository"
       },
       {
         "org": "EASL",
@@ -3352,8 +3429,12 @@ const scheduleResources = {
         "addedBy": "hermes-december-source-curation",
         "addedAt": "2026-11-30"
       }
-    ], "quiz": [],
-    "resourceStatus": "pending", "quizStatus": "pending-source-pdfs", "quizSourcePdfs": []
+    ],
+    "quiz": [],
+    "resourceStatus": "pending",
+    "quizStatus": "pending-source-pdfs",
+    "quizSourcePdfs": [],
+    "resourceNotes": "Verified live library and previously published Weekly/Archive cards are public; new guidelines and targeted articles are held for Schedule Review. Quiz awaits original source PDFs."
   },
   "guyana-recap": {
     "guidelines": [],
@@ -3366,6 +3447,30 @@ const scheduleResources = {
   "gi-tract-cancers-screening": {
     "guidelines": [
       {
+        "org": "ACG",
+        "year": "2021",
+        "month": "March",
+        "topic": "Colorectal Cancer Screening",
+        "urgency": "High",
+        "title": "ACG Clinical Guidelines: Colorectal Cancer Screening 2021",
+        "summary": "Updated guidelines for colorectal cancer screening including recommendations for average-risk individuals and quality indicators.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33657038/",
+        "status": "approved",
+        "sourceRepository": "clinical-guidelines-repository"
+      },
+      {
+        "org": "ACG",
+        "year": "2025",
+        "month": "Mar",
+        "topic": "Diagnosis and Management of Gastric Premalignant Conditions",
+        "urgency": "High",
+        "title": "ACG Clinical Guideline: Diagnosis and Management of Gastric Premalignant Conditions",
+        "summary": "ACG guidance addressing Diagnosis and Management of Gastric Premalignant Conditions. Included in the repo-managed guideline library from society guidance pages with an item-level source link when available.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40072510/",
+        "status": "approved",
+        "sourceRepository": "clinical-guidelines-repository"
+      },
+      {
         "org": "ACS",
         "year": "2026",
         "month": "May",
@@ -3373,26 +3478,6 @@ const scheduleResources = {
         "title": "Colorectal cancer screening: An update to the American Cancer Society guideline, 2026",
         "summary": "ACS 2026 average-risk screening update: start at 45; blood tests are nonpreferred and only for those who decline or do not complete preferred tests; positive noncolonoscopy tests require colonoscopy.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42200680/",
-        "status": "candidate"
-      },
-      {
-        "org": "ACG",
-        "year": "2021",
-        "month": "Mar",
-        "topic": "December 2026 lecture",
-        "title": "ACG Clinical Guidelines: Colorectal Cancer Screening 2021",
-        "summary": "Verified latest ACG average-risk colorectal screening guideline record; do not use the uncited 2024 update title in the legacy repository.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/33657038/",
-        "status": "candidate"
-      },
-      {
-        "org": "ACG",
-        "year": "2025",
-        "month": "Mar",
-        "topic": "December 2026 lecture",
-        "title": "ACG Clinical Guideline: Diagnosis and Management of Gastric Premalignant Conditions",
-        "summary": "2025 ACG gastric premalignancy guideline: risk-stratified surveillance for high-risk conditions; insufficient U.S. evidence to recommend endoscopic screening in high-risk U.S. groups.",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13166553/",
         "status": "candidate"
       },
       {
@@ -3417,6 +3502,111 @@ const scheduleResources = {
       }
     ],
     "newsAndArticles": [
+      {
+        "section": "News and Articles",
+        "title": "Participation in stool-based screening program cut colorectal cancer mortality by 43%",
+        "oneLineSummary": "Organized stool testing and better completion may produce meaningful population benefit, but the 43% estimate depends on adherence and contamination adjustments and is not the original intent-to-treat effect.",
+        "doi": "10.1001/jamanetworkopen.2026.29856",
+        "pmid": "",
+        "source": "healio.com / JAMA Network Open",
+        "sourceRepository": "weeklyArchive",
+        "url": "https://doi.org/10.1001/jamanetworkopen.2026.29856",
+        "date": "Nov 5, 2026",
+        "topic": "Colorectal Cancer Screening",
+        "type": "Research",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Risk Factors of Proximal and Distal Advanced Colorectal Conventional and Serrated Neoplasia in Adults Younger Than 50 Years of Age",
+        "oneLineSummary": "Family history of colorectal cancer was associated with right-sided advanced neoplasia (OR 1.62); these associations may inform risk discussions but do not establish causality or change screening eligibility on their own.",
+        "doi": "10.14309/ajg.0000000000003950",
+        "pmid": "",
+        "source": "American Journal of Gastroenterology (October 2026 print issue; user-shared article page)",
+        "sourceRepository": "weeklyArchive",
+        "url": "https://doi.org/10.14309/ajg.0000000000003950",
+        "date": "Oct 2026",
+        "topic": "Colorectal Cancer Prevention",
+        "type": "Research",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Incomplete intestinal metaplasia progressed to gastric cancer sevenfold faster, analysis finds",
+        "oneLineSummary": "Across 83 prevalence studies plus progression cohorts, incomplete intestinal metaplasia accounted for 53% of confirmed cases and progressed at 12.15 versus 1.73 gastric cancers per 1,000 person-years for complete metaplasia, while limited versus extensive disease rates did not di",
+        "doi": "",
+        "pmid": "42680048",
+        "source": "news.gastro.org",
+        "sourceRepository": "weeklyArchive",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42680048/",
+        "date": "Sep 25, 2026",
+        "topic": "Gastric Intestinal Metaplasia",
+        "type": "Research",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Colonoscopy screening lowered colorectal cancer incidence 19% over 13 years",
+        "oneLineSummary": "CRC risk was 1.46% with invitation versus 1.80% without invitation (19% relative reduction; 0.34-percentage-point absolute reduction; number needed to invite 294); only 42% of invitees underwent colonoscopy.",
+        "doi": "",
+        "pmid": "",
+        "source": "news.gastro.org",
+        "sourceRepository": "weeklyArchive",
+        "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)00508-8/abstract",
+        "date": "Sep 2, 2026",
+        "topic": "Colorectal Cancer Screening",
+        "type": "Research",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Positive interval FIT after colonoscopy supports offering repeat colonoscopy",
+        "oneLineSummary": "Cumulative PCCRC incidence was 3.02% after a positive interval FIT versus 0.47% with no interval FIT and 0.17% with a negative interval FIT, supporting repeat colonoscopy after a positive interval FIT despite a recent colonoscopy.",
+        "doi": "",
+        "pmid": "",
+        "source": "GI & Hepatology News",
+        "sourceRepository": "weeklyArchive",
+        "url": "https://www.cghjournal.org/article/S1542-3565(26)00353-8/fulltext",
+        "date": "Jun 12, 2026",
+        "topic": "Colorectal Cancer Screening",
+        "type": "Research",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Lynch syndrome surveillance linked to lower mortality, but not fewer cancers",
+        "oneLineSummary": "More frequent surveillance was not associated with lower colorectal cancer incidence or fewer late-stage cancers.",
+        "doi": "10.1136/gutjnl-2025-337379",
+        "pmid": "",
+        "source": "news.gastro.org",
+        "sourceRepository": "weeklyArchive",
+        "url": "https://doi.org/10.1136/gutjnl-2025-337379",
+        "date": "Aug 27, 2026",
+        "topic": "Hereditary Colorectal Cancer",
+        "type": "Research",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Daily consumption of sugary drinks linked to more than double risk for gastric cancer",
+        "oneLineSummary": "Daily consumption was associated with HR 2.45 (95% CI 1.49-4.04) for gastric cancer.",
+        "doi": "",
+        "pmid": "",
+        "source": "healio.com",
+        "sourceRepository": "weeklyArchive",
+        "url": "https://www.ghadvances.org/article/S2772-5723(26)00218-9/fulltext",
+        "date": "Aug 27, 2026",
+        "topic": "Gastric Cancer Prevention",
+        "type": "Research",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      },
       {
         "section": "News and Articles",
         "title": "Long-term effects of colonoscopy screening on colorectal cancer incidence and mortality: a multicountry, population-based randomised controlled trial",
@@ -3453,8 +3643,12 @@ const scheduleResources = {
         "addedBy": "hermes-december-source-curation",
         "addedAt": "2026-11-30"
       }
-    ], "quiz": [],
-    "resourceStatus": "pending", "quizStatus": "pending-source-pdfs", "quizSourcePdfs": []
+    ],
+    "quiz": [],
+    "resourceStatus": "pending",
+    "quizStatus": "pending-source-pdfs",
+    "quizSourcePdfs": [],
+    "resourceNotes": "Verified live library and previously published Weekly/Archive cards are public; new guidelines and targeted articles are held for Schedule Review. Quiz awaits original source PDFs."
   },
   "liver-board-review": {
     "guidelines": [],

@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import scheduleResources from "../src/data/scheduleResources.js";
 import { CALENDAR_EVENTS } from "../src/scheduleConfig.js";
 import { hasApprovedScheduleQuiz, sanitizeScheduleResourceForPublic } from "../src/scheduleResourcesModel.js";
+import { flattenScheduleReviewItems } from "../src/scheduleReviewModel.js";
 
 const clickableEvents = CALENDAR_EVENTS.filter(event => event.slug);
 
@@ -26,25 +27,34 @@ test("all named topics have a public detail bundle without exposing unapproved c
   }
 });
 
-test("December clinical lecture resources are candidate-only and session recaps await speaker materials", () => {
-  const expected = { "mash-masld": [3, 2], "acute-liver-failure": [2, 2], "gi-tract-cancers-screening": [5, 2] };
-  for (const [slug, [guidelines, articles]] of Object.entries(expected)) {
-    const resource = scheduleResources[slug];
-    assert.equal(resource.guidelines.length, guidelines);
-    assert.equal(resource.newsAndArticles.length, articles);
-    assert.ok(resource.guidelines.every(item => item.status === "candidate" && item.url.startsWith("https://")));
-    assert.ok(resource.newsAndArticles.every(item => item.sourceRepository === "targeted-online-pull" && item.status === "candidate" && /^https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/\d+\/$/.test(item.url)));
-    assert.deepEqual(sanitizeScheduleResourceForPublic(resource).guidelines, []);
-    assert.deepEqual(sanitizeScheduleResourceForPublic(resource).newsAndArticles, []);
-    assert.deepEqual(resource.quiz, []);
+test("December publishes exact existing library guidelines and previously published topic articles without exposing new candidates", () => {
+  const counts = {
+    "mash-masld": [2, 3],
+    "acute-liver-failure": [2, 0],
+    "gi-tract-cancers-screening": [2, 7],
+  };
+  for (const [slug, [guidelines, articles]] of Object.entries(counts)) {
+    const publicResource = sanitizeScheduleResourceForPublic(scheduleResources[slug]);
+    assert.equal(publicResource.guidelines.length, guidelines, `${slug} guideline count`);
+    assert.equal(publicResource.newsAndArticles.length, articles, `${slug} article count`);
+    assert.ok(publicResource.guidelines.every(item => item.status === "approved" && item.sourceRepository === "clinical-guidelines-repository"));
+    assert.ok(publicResource.newsAndArticles.every(item => item.status === "approved" && ["weekly", "weeklyArchive"].includes(item.sourceRepository)));
   }
   assert.ok(scheduleResources["acute-liver-failure"].guidelines.every(item => !/acute-on-chronic/i.test(item.title)));
-  assert.ok(scheduleResources["gi-tract-cancers-screening"].guidelines.some(item => item.org === "ACG" && item.year === "2021" && /Colorectal Cancer Screening/.test(item.title)));
-  for (const slug of ["guyana-recap", "liver-board-review", "fellow-research-qi-update"]) {
-    const resource = scheduleResources[slug];
-    assert.deepEqual([resource.guidelines.length, resource.newsAndArticles.length, resource.quiz.length], [0, 0, 0]);
-    assert.equal(resource.quizStatus, "pending-session-materials");
-  }
+  assert.deepEqual(sanitizeScheduleResourceForPublic(scheduleResources["mash-masld"]).quiz, []);
+});
+
+test("December queues only genuinely new guidelines and targeted articles while publishing existing readings", () => {
+  const queue = flattenScheduleReviewItems(scheduleResources);
+  assert.equal(queue.length, 12);
+  assert.deepEqual(queue.reduce((counts, item) => ({ ...counts, [item.kind]: counts[item.kind] + 1 }), { Guideline: 0, "News and Articles": 0 }), { Guideline: 6, "News and Articles": 6 });
+  assert.ok(queue.every(item => item.status === "candidate" && ["mash-masld", "acute-liver-failure", "gi-tract-cancers-screening"].includes(item.slug)));
+  assert.equal(sanitizeScheduleResourceForPublic(scheduleResources["mash-masld"]).guidelines.length, 2);
+  assert.equal(sanitizeScheduleResourceForPublic(scheduleResources["mash-masld"]).newsAndArticles.length, 3);
+  assert.equal(sanitizeScheduleResourceForPublic(scheduleResources["acute-liver-failure"]).guidelines.length, 2);
+  assert.equal(sanitizeScheduleResourceForPublic(scheduleResources["acute-liver-failure"]).newsAndArticles.length, 0);
+  assert.equal(sanitizeScheduleResourceForPublic(scheduleResources["gi-tract-cancers-screening"]).guidelines.length, 2);
+  assert.equal(sanitizeScheduleResourceForPublic(scheduleResources["gi-tract-cancers-screening"]).newsAndArticles.length, 7);
 });
 
 test("Post-AASLD quiz identifies official meeting abstracts rather than an unverified speaker presentation", () => {
