@@ -28,32 +28,12 @@ async function renderLecture(slug, { showQuiz = false } = {}) {
   }
 }
 
-test('approved Portal Hypertension resources and quiz are accessible', async () => {
-  const text = await renderLecture('portal-hypertension');
-  assert.match(text, /Portal Hypertension/);
-  assert.match(text, /PMID 40689908/);
-  assert.match(text, /PMID 41138818/);
-  assert.match(text, /Show Topic Quiz/);
-  assert.doesNotMatch(text, /A source-based topic quiz has not been completed and approved yet/);
-});
-
-test('approved Cirrhosis 101 resources and quiz are accessible', async () => {
-  const text = await renderLecture('cirrhosis-101');
-  assert.match(text, /Cirrhosis/);
-  assert.match(text, /PMID 41974013/);
-  assert.match(text, /PMID 39908052/);
-  assert.match(text, /Show Topic Quiz/);
-  assert.doesNotMatch(text, /A source-based topic quiz has not been completed and approved yet/);
-});
-
-test('Post-AASLD quiz is accessible while session-specific readings remain pending', async () => {
-  const text = await renderLecture('post-aasld-update', { showQuiz:true });
-  assert.match(text, /Post-AASLD Update/);
-  assert.match(text, /No approved guidelines yet/);
-  assert.match(text, /No approved articles yet/);
-  assert.match(text, /Question 1 of 10/);
-  assert.match(text, /official 2026 AASLD late-breaking abstracts, not a recap of the speaker's presentation/);
-  assert.match(text, /Original source PDF/);
-  assert.doesNotMatch(text, /A source-based topic quiz has not been completed and approved yet/);
-  assert.doesNotMatch(text, /Run the schedule cron to populate/);
+test('December lecture panels are clickable with honest pending-resource and quiz placeholders', async () => {
+  for (const slug of ['mash-masld', 'acute-liver-failure', 'guyana-recap', 'gi-tract-cancers-screening', 'liver-board-review', 'fellow-research-qi-update']) {
+    const text = await renderLecture(slug);
+    assert.match(text, /No approved guidelines yet/, slug);
+    assert.match(text, /No approved articles yet/, slug);
+    assert.match(text, /A source-based topic quiz has not been completed and approved yet/, slug);
+    assert.doesNotMatch(text, /Show Topic Quiz/, slug);
+  }
 });

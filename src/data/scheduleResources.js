@@ -3218,6 +3218,42 @@ const scheduleResources = {
       "2026-late-breaking-abstracts.pdf"
     ],
     "quizGeneratedAt": "2026-11-20T16:30:00Z"
+  },
+  "mash-masld": {
+    "guidelines": [], "newsAndArticles": [], "quiz": [],
+    "resourceStatus": "pending", "quizStatus": "pending-source-pdfs", "quizSourcePdfs": []
+  },
+  "acute-liver-failure": {
+    "guidelines": [], "newsAndArticles": [], "quiz": [],
+    "resourceStatus": "pending", "quizStatus": "pending-source-pdfs", "quizSourcePdfs": []
+  },
+  "guyana-recap": {
+    "guidelines": [],
+    "newsAndArticles": [],
+    "quiz": [],
+    "resourceStatus": "pending",
+    "quizStatus": "pending-session-materials",
+    "quizSourcePdfs": []
+  },
+  "gi-tract-cancers-screening": {
+    "guidelines": [], "newsAndArticles": [], "quiz": [],
+    "resourceStatus": "pending", "quizStatus": "pending-source-pdfs", "quizSourcePdfs": []
+  },
+  "liver-board-review": {
+    "guidelines": [],
+    "newsAndArticles": [],
+    "quiz": [],
+    "resourceStatus": "pending",
+    "quizStatus": "pending-session-materials",
+    "quizSourcePdfs": []
+  },
+  "fellow-research-qi-update": {
+    "guidelines": [],
+    "newsAndArticles": [],
+    "quiz": [],
+    "resourceStatus": "pending",
+    "quizStatus": "pending-session-materials",
+    "quizSourcePdfs": []
   }
 };
 

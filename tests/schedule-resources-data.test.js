@@ -7,7 +7,7 @@ import { hasApprovedScheduleQuiz, sanitizeScheduleResourceForPublic } from "../s
 const clickableEvents = CALENDAR_EVENTS.filter(event => event.slug);
 
 test("all named topics have a public detail bundle without exposing unapproved content", () => {
-  assert.deepEqual(clickableEvents.map(event => event.slug), ["appendix-and-anus-pathology", "portal-hypertension", "cirrhosis-101", "post-aasld-update"]);
+  assert.deepEqual(clickableEvents.map(event => event.slug), ["mash-masld", "acute-liver-failure", "guyana-recap", "gi-tract-cancers-screening", "liver-board-review", "fellow-research-qi-update"]);
   for (const event of clickableEvents) {
     const resource = scheduleResources[event.slug];
     assert.ok(resource, `${event.slug} should have a schedule resource bundle`);
@@ -16,8 +16,9 @@ test("all named topics have a public detail bundle without exposing unapproved c
     assert.ok(Array.isArray(resource.quiz), `${event.slug} should have a quiz slot`);
     const publicResource = sanitizeScheduleResourceForPublic(resource);
     assert.ok(publicResource.guidelines.every(item => item.status === "approved"), `${event.slug} must expose only approved guidelines`);
-    assert.equal(hasApprovedScheduleQuiz(resource), true, `${event.slug} must have a complete source-PDF-backed quiz`);
-    assert.equal(publicResource.quiz.length, 10, `${event.slug} must publish ten quiz questions`);
+    assert.equal(hasApprovedScheduleQuiz(resource), false, `${event.slug} quiz is pending verified source PDFs`);
+    assert.equal(publicResource.quiz.length, 0, `${event.slug} must not expose an invented quiz`);
+    assert.equal(resource.resourceStatus, "pending", `${event.slug} must disclose pending content`);
     assert.ok(
       publicResource.newsAndArticles.every(item => item.sourceRepository !== "targeted-online-pull" || item.status === "approved"),
       `${event.slug} public articles must not include unapproved targeted online-search cards`,
