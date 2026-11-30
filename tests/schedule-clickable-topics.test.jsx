@@ -28,7 +28,7 @@ async function renderLecture(slug, { showQuiz = false } = {}) {
   }
 }
 
-test('December lecture panels show approved readings independently of pending source-based quizzes', async () => {
+test('December lecture panels show approved readings and completed quizzes only where source PDFs were audited', async () => {
   const hasGuidelines = new Set(['mash-masld', 'acute-liver-failure', 'gi-tract-cancers-screening']);
   const hasArticles = new Set(['mash-masld', 'gi-tract-cancers-screening']);
   for (const slug of ['mash-masld', 'acute-liver-failure', 'guyana-recap', 'gi-tract-cancers-screening', 'liver-board-review', 'fellow-research-qi-update']) {
@@ -37,7 +37,15 @@ test('December lecture panels show approved readings independently of pending so
     else assert.match(text, /No approved guidelines yet/, slug);
     if (hasArticles.has(slug)) assert.doesNotMatch(text, /No approved articles yet/, slug);
     else assert.match(text, /No approved articles yet/, slug);
-    assert.match(text, /A source-based topic quiz has not been completed and approved yet/, slug);
-    assert.doesNotMatch(text, /Show Topic Quiz/, slug);
+    if (hasGuidelines.has(slug)) {
+      assert.doesNotMatch(text, /A source-based topic quiz has not been completed and approved yet/, slug);
+      assert.match(text, /Show Topic Quiz/, slug);
+      const quizText = await renderLecture(slug, { showQuiz:true });
+      assert.match(quizText, /Question 1 of 10/, slug);
+      assert.match(quizText, /TOPIC QUIZ/, slug);
+    } else {
+      assert.match(text, /A source-based topic quiz has not been completed and approved yet/, slug);
+      assert.doesNotMatch(text, /Show Topic Quiz/, slug);
+    }
   }
 });
