@@ -26,6 +26,23 @@ test("all named topics have a public detail bundle without exposing unapproved c
   }
 });
 
+test("December publishes exact existing library guidelines and previously published topic articles without exposing new candidates", () => {
+  const counts = {
+    "mash-masld": [2, 3],
+    "acute-liver-failure": [2, 0],
+    "gi-tract-cancers-screening": [2, 7],
+  };
+  for (const [slug, [guidelines, articles]] of Object.entries(counts)) {
+    const publicResource = sanitizeScheduleResourceForPublic(scheduleResources[slug]);
+    assert.equal(publicResource.guidelines.length, guidelines, `${slug} guideline count`);
+    assert.equal(publicResource.newsAndArticles.length, articles, `${slug} article count`);
+    assert.ok(publicResource.guidelines.every(item => item.status === "approved" && item.sourceRepository === "clinical-guidelines-repository"));
+    assert.ok(publicResource.newsAndArticles.every(item => item.status === "approved" && ["weekly", "weeklyArchive"].includes(item.sourceRepository)));
+  }
+  assert.ok(scheduleResources["acute-liver-failure"].guidelines.every(item => !/acute-on-chronic/i.test(item.title)));
+  assert.deepEqual(sanitizeScheduleResourceForPublic(scheduleResources["mash-masld"]).quiz, []);
+});
+
 test("Post-AASLD quiz identifies official meeting abstracts rather than an unverified speaker presentation", () => {
   const resource = scheduleResources["post-aasld-update"];
   assert.match(resource.resourceNotes, /2026 AASLD late-breaking abstracts/i);
