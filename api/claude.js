@@ -1,5 +1,7 @@
 // api/claude.js
 import guidelineSupplements from "../src/data/guidelineSupplements.js";
+import guidelineLinkOverlays from "../src/data/guidelineLinkOverlays.js";
+import { applyGuidelineOverlays } from "../src/guidelineLinkQuality.js";
 import weekly from "../src/data/weekly.js";
 import weeklyArchive from "../src/data/weeklyArchive.js";
 import scheduleResources from "../src/data/scheduleResources.js";
@@ -87,7 +89,9 @@ export function dedupeGuidelines(items) {
     const identity = guidelineIdentity(item);
     const token = normalizedGuidelineToken(item);
     const duplicateByToken = tokens.some(existingToken => isDuplicateGuidelineToken(existingToken, token));
-    if (existing.has(identity) || duplicateByToken) continue;
+    // A shared URL is not a shared document: legacy cache rows can point
+    // distinct titles at the same dead path or even the same wrong PMID.
+    if ((existing.has(identity) && tokens.includes(token)) || duplicateByToken) continue;
     deduped.push(item);
     existing.add(identity);
     tokens.push(token);
@@ -97,7 +101,11 @@ export function dedupeGuidelines(items) {
 }
 
 function mergeGuidelineSupplements(repo) {
-  return dedupeGuidelines([...(repo || []), ...guidelineSupplements]);
+  return mergeGuidelinesWithOverlays([...(repo || []), ...guidelineSupplements]);
+}
+
+export function mergeGuidelinesWithOverlays(items, overlays = guidelineLinkOverlays) {
+  return applyGuidelineOverlays(dedupeGuidelines(items), overlays);
 }
 
 const NEW_GUIDELINE_ALERT_MAX_AGE_DAYS = 31;
@@ -127,7 +135,7 @@ function isRecentGuidelineAlert(item, now = Date.now()) {
 
 export function buildNewGuidelineAlerts(cached = [], now = Date.now()) {
   const repoManagedAlerts = guidelineSupplements.filter(item => guidelineAlertTimestamp(item) != null);
-  return dedupeGuidelines([...(Array.isArray(cached) ? cached : []), ...repoManagedAlerts])
+  return mergeGuidelinesWithOverlays([...(Array.isArray(cached) ? cached : []), ...repoManagedAlerts])
     .filter(item => isRecentGuidelineAlert(item, now))
     .sort((a, b) => (guidelineAlertTimestamp(b) || 0) - (guidelineAlertTimestamp(a) || 0));
 }
