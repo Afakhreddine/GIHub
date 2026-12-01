@@ -1,5 +1,6 @@
 import { loadPrChecksState } from "../src/githubChecks.js";
 import { validCommunityApprovals, validCommunitySource } from "../src/communityReviewMatch.js";
+import { validGuidelineEvidence, verifyGuidelineSource } from "../src/guidelineLinkQuality.js";
 
 const DEFAULT_OWNER = "Afakhreddine";
 const DEFAULT_REPO = "GIHub";
@@ -31,6 +32,7 @@ export function validateSchedulePublishRequest(req, env = process.env) {
   if (!req?.body?.approved) return { ok:false, status:400, error:`At least one ${isGuidelines ? "guideline" : "card"} must be approved, and every ${isGuidelines ? "candidate" : "card"} must be reviewed before publishing.` };
   if (isGuidelines) {
     if (!Array.isArray(req?.body?.supplements) || req.body.supplements.length === 0) return { ok:false, status:400, error:"No approved guideline supplements were provided for publication." };
+    if (req.body.supplements.some(item => !validGuidelineEvidence(item))) return { ok:false, status:400, error:"Guideline source verification required: exact title, PMID, date, and item-level evidence URL." };
   } else if (!Array.isArray(req?.body?.approvedItems) || req.body.approvedItems.length === 0) {
     return { ok:false, status:400, error:"No approved schedule cards were provided for publication." };
   }
@@ -135,6 +137,7 @@ function guidelineKey(item) {
 }
 
 export function mergeGuidelineSupplements(existing = [], additions = []) {
+  if (additions.some(item => !validGuidelineEvidence(item))) throw new Error("Guideline source verification required before publishing.");
   const merged = [...(existing || [])];
   const seen = new Set(merged.map(guidelineKey));
   for (const item of additions || []) {
@@ -147,6 +150,10 @@ export function mergeGuidelineSupplements(existing = [], additions = []) {
       title:String(item?.title || "").trim(),
       summary:String(item?.summary || "").trim(),
       url:String(item?.url || "").trim(),
+      verifiedTitle:String(item?.verifiedTitle || "").trim(),
+      verifiedPmid:String(item?.verifiedPmid || "").trim(),
+      verifiedAt:String(item?.verifiedAt || "").trim(),
+      evidenceUrl:String(item?.evidenceUrl || "").trim(),
     };
     if (!normalized.org || !normalized.year || !normalized.title || !normalized.url) continue;
     const key = guidelineKey(normalized);
@@ -255,6 +262,9 @@ async function updateGuidelineSupplementsOnBranch(config, pull, supplements, sum
 }
 
 export async function publishGuidelineReview(config, payload) {
+  for (const item of payload.supplements || []) {
+    if (!await verifyGuidelineSource(item)) return { ok:false, published:false, reason:"Independent PubMed title/year verification failed; no guideline published." };
+  }
   const pull = await githubFetch(config, `/pulls/${config.pullNumber}`);
   if (pull.state !== "open") return { ok:false, published:false, reason:`PR #${config.pullNumber} is ${pull.state}.` };
 

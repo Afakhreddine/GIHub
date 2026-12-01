@@ -1,4 +1,5 @@
 const STORAGE_KEY = "gihub_guideline_review_decisions_v1";
+import { validGuidelineEvidence } from "./guidelineLinkQuality.js";
 
 export function isGuidelineReviewPath(pathname) {
   return pathname === "/review/guidelines" || pathname === "/review/guidelines/";
@@ -69,7 +70,8 @@ export function guidelineReviewDecisionCounts(items, decisions) {
 export function canPublishGuidelineReview(items, decisions) {
   if (!items?.length) return false;
   const counts = guidelineReviewDecisionCounts(items, decisions);
-  return counts.approved > 0 && counts.reviewed === counts.total && counts.unreviewed === 0;
+  return counts.approved > 0 && counts.reviewed === counts.total && counts.unreviewed === 0
+    && items.filter(item => decisions[guidelineItemId(item)] === "Approve").every(validGuidelineEvidence);
 }
 
 export function guidelineToSupplement(item) {
@@ -82,6 +84,10 @@ export function guidelineToSupplement(item) {
     title:String(item?.title || "").trim(),
     summary:String(item?.summary || "").trim(),
     url:String(item?.url || "").trim(),
+    verifiedTitle:String(item?.verifiedTitle || "").trim(),
+    verifiedPmid:String(item?.verifiedPmid || "").trim(),
+    verifiedAt:String(item?.verifiedAt || "").trim(),
+    evidenceUrl:String(item?.evidenceUrl || "").trim(),
   };
 }
 

@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import fs from "node:fs";
 import path from "node:path";
+import { validGuidelineEvidence, verifyGuidelineSource } from "../src/guidelineLinkQuality.js";
 
 const REPO_ROOT = path.resolve(import.meta.dirname, "..");
 const OUTPUT = path.join(REPO_ROOT, "src", "data", "guidelines.js");
@@ -97,6 +98,18 @@ try {
 if (!Array.isArray(parsed)) {
   console.error("Input JSON must be an array.");
   process.exit(2);
+}
+
+if (parsed.some(item => !validGuidelineEvidence(item))) {
+  console.error("Guideline source verification required: matching title, PMID, date and item-level evidence URL for every submitted record.");
+  process.exit(1);
+}
+
+for (const item of parsed) {
+  if (!await verifyGuidelineSource(item)) {
+    console.error(`Independent PubMed title/year verification failed for ${item.title}; seed unchanged.`);
+    process.exit(1);
+  }
 }
 
 const guidelines = sortGuidelines(parsed.map(normalize));
