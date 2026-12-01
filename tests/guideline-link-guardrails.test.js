@@ -35,6 +35,17 @@ test('identity-keyed corrections retain distinct records sharing a bad URL and r
   assert.equal(applyGuidelineOverlays([{...item,url:'https://example.org/new'}],overlays)[0].url,'https://example.org/new');
 });
 
+test('one identity can whitelist two independently reviewed old URLs without accepting a third', () => {
+  const alternate='https://www.asge.org/home/resources/publications/guidelines/achalasia-methodology';
+  const overlays={[guidelineItemKey(item)]:{...verified,originalUrls:[item.url,alternate]}};
+  const rows=[item,{...item,url:alternate},{...item,url:'https://example.org/other'},{...item,year:'2024',url:alternate},{...item,title:'Different paper',url:alternate}];
+  const result=applyGuidelineOverlays(rows,overlays);
+  assert.equal(result.length,rows.length);
+  assert.deepEqual(result.map(row=>row.url),[verified.url,verified.url,...rows.slice(2).map(row=>row.url)]);
+  assert.equal(result[0].sourceVerification.verifiedPmid,'123456');
+  assert.equal(result[1].sourceVerification.verifiedPmid,'123456');
+});
+
 test('API merge keeps different-title cache records sharing one broken URL', () => {
   assert.equal(dedupeGuidelines([item,{...item,title:'ASGE separate methodology'}]).length,2);
   assert.equal(dedupeGuidelines([{...item,url:'https://pubmed.ncbi.nlm.nih.gov/123456/'},{...item,title:'ASGE separate methodology',url:'https://pubmed.ncbi.nlm.nih.gov/123456/'}]).length,2);
