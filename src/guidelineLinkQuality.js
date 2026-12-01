@@ -49,7 +49,8 @@ export async function verifyGuidelineSource(item, fetcher=fetch) {
 export function applyGuidelineOverlays(items, overlays={}) {
   return (items || []).map(item=>{
     const correction=overlays[guidelineItemKey(item)];
-    if (!correction || urlKey(correction.originalUrl)!==urlKey(item.url) || !validGuidelineEvidence({...item,...correction})) return item;
+    const allowedUrls=Array.isArray(correction?.originalUrls) ? correction.originalUrls : [correction?.originalUrl];
+    if (!correction || !allowedUrls.some(url=>urlKey(url) && urlKey(url)===urlKey(item.url)) || !validGuidelineEvidence({...item,...correction})) return item;
     return {...item,url:correction.url,sourceVerification:{verifiedTitle:correction.verifiedTitle,verifiedPmid:correction.verifiedPmid || null,verifiedAt:correction.verifiedAt,evidenceUrl:correction.evidenceUrl}};
   });
 }
