@@ -6,7 +6,7 @@ import { JSDOM } from 'jsdom';
 import { renderToStaticMarkup } from 'react-dom/server';
 import App from '../src/App.jsx';
 import { ContributionBar, Discussion } from '../src/Community.jsx';
-import { articleTarget, guidelineTarget } from '../src/communityTargets.js';
+import { articleTarget, guidelineTarget, lectureTarget } from '../src/communityTargets.js';
 import guidelines from '../src/data/guidelines.js';
 import scheduleResources from '../src/data/scheduleResources.js';
 import weekly from '../src/data/weekly.js';
@@ -56,9 +56,10 @@ test('a repository guideline has the same comment target on the Guidelines page 
   }
 });
 
-test('a published Schedule guideline resource keeps its own shared comment thread', async () => {
-  const slug = 'appendix-and-anus-pathology';
-  const item = scheduleResources[slug].guidelines[0];
+test('a current December Schedule lecture retains its discussion thread with a published quiz', async () => {
+  const slug = 'mash-masld';
+  assert.ok(scheduleResources[slug].guidelines.length > 0);
+  assert.equal(scheduleResources[slug].quiz.length, 10);
   const dom = new JSDOM('<div id="root"></div>', { url: `https://mygihub.com/schedule?lecture=${slug}` });
   const previous = { window: globalThis.window, document: globalThis.document, fetch: globalThis.fetch, IS_REACT_ACT_ENVIRONMENT: globalThis.IS_REACT_ACT_ENVIRONMENT };
   try {
@@ -68,7 +69,7 @@ test('a published Schedule guideline resource keeps its own shared comment threa
     globalThis.fetch = async () => Response.json(account);
     const root = createRoot(dom.window.document.getElementById('root'));
     await act(async () => { root.render(<App initialActive="schedule" initialAccount={account} />); });
-    assert.ok(dom.window.document.querySelector(`[data-community-target="${guidelineTarget(item)}"]`));
+    assert.ok(dom.window.document.querySelector(`[data-community-target="${lectureTarget(slug)}"]`));
     await act(async () => root.unmount());
   } finally {
     Object.assign(globalThis, previous);

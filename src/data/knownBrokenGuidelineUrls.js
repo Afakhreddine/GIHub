@@ -56,6 +56,7 @@ export const KNOWN_BROKEN_GUIDELINE_URLS = new Set([
   "https://www.asge.org/home/resources/publications/guidelines/endoscopic-eradication-therapy-barretts",
   "https://www.asge.org/home/resources/publications/guidelines/gi-endoscopy-in-patients-on-anticoagulation-therapy",
   "https://www.asge.org/home/resources/publications/guidelines/multisociety-guideline-on-reprocessing-flexible-gastrointestinal-endoscopes-and-accessories",
+  "https://www.asge.org/home/resources/publications/guidelines/interventions-to-improve-adenoma-detection-rates-for-colonoscopy",
   "https://www.asge.org/home/resources/publications/guidelines/quality-in-endoscopy",
   "https://www.asge.org/home/resources/publications/guidelines/quality-indicators-common-to-all-gi-endoscopic-procedures",
   "https://www.asge.org/home/resources/publications/guidelines/quality-indicators-common-to-all-gi-endoscopic-procedures-2015",

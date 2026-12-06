@@ -60,7 +60,7 @@ export function flattenScheduleResources(resources = {}) {
 }
 
 export function isNewScheduleSearchCard(item) {
-  return (item?.kind === "News and Articles" && (item?.sourceRepository === "targeted-online-pull" || (item?.sourceRepository === "community-suggestion" && item?.status === "candidate")))
+  return (item?.kind === "News and Articles" && ((item?.sourceRepository === "targeted-online-pull" || item?.sourceRepository === "community-suggestion") && item?.status === "candidate"))
     || (item?.kind === "Guideline" && item?.status === "candidate");
 }
 

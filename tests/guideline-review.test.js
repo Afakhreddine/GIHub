@@ -33,11 +33,17 @@ test("guideline review model requires every candidate reviewed before publishing
   const decisions = Object.fromEntries(candidates.map(item => [guidelineItemId(item), "Approve"]));
   assert.equal(guidelineItemId(candidates[0]), "pmid:43062379");
   assert.equal(canPublishGuidelineReview(candidates, {}), false);
-  assert.equal(canPublishGuidelineReview(candidates, decisions), true);
+  assert.equal(canPublishGuidelineReview(candidates, decisions), false);
   const payload = buildGuidelinePublishPayload(candidates, decisions);
-  assert.equal(payload.approved, true);
+  assert.equal(payload.approved, false);
   assert.equal(payload.supplements.length, candidates.length);
   assert.deepEqual(payload.supplements[0], guidelineToSupplement(candidates[0]));
+});
+
+test('unverified candidates cannot be approved for publication', () => {
+  const decisions=Object.fromEntries(candidates.map(candidate=>[guidelineItemId(candidate),'Approve']));
+  assert.equal(canPublishGuidelineReview(candidates,decisions),false);
+  assert.equal(buildGuidelinePublishPayload(candidates,decisions).approved,false);
 });
 
 test("guideline review filtering and routes work", () => {
@@ -66,7 +72,7 @@ test("guideline review API parses candidate modules and selects latest guideline
 
 test("guideline publish API appends approved supplements without duplicates", () => {
   const existing = [{ org:"ACG", year:"2020", month:"Jan", topic:"IBS", urgency:"Routine", title:"Old", summary:"Old", url:"https://pubmed.ncbi.nlm.nih.gov/1/" }];
-  const addition = guidelineToSupplement(candidates[0]);
+  const addition = guidelineToSupplement({...candidates[0],verifiedTitle:candidates[0].title,verifiedPmid:candidates[0].pmid,verifiedAt:'2026-11-30',evidenceUrl:candidates[0].url});
   const merged = mergeGuidelineSupplements(existing, [addition, addition]);
   assert.equal(merged.length, 2);
   const source = buildGuidelineSupplementsFile(merged);

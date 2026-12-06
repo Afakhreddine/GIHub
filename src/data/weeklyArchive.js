@@ -3,6 +3,66 @@
 
 const weeklyArchive = [
   {
+    "title": "Data support extending surveillance to 5 years after high-risk adenoma removal",
+    "oneLineSummary": "This may support de-escalation, but the prespecified primary endpoint is at 10 years and the noninferiority margin was 0.7 percentage points.",
+    "doi": "",
+    "pmid": "42748427",
+    "source": "healio.com / New England Journal of Medicine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42748427/",
+    "date": "Nov 10, 2026",
+    "topic": "Post-polypectomy Surveillance",
+    "type": "Research",
+    "archivedFrom": "2026-11-30"
+  },
+  {
+    "title": "Diffuse esophageal eosinophilia tied to more severe EoE, lower steroid response",
+    "oneLineSummary": "Separate proximal and distal biopsies may add prognostic context, but retrospective design, off-label steroid formulations, and provider-documented symptoms limit treatment-selection conclusions.",
+    "doi": "",
+    "pmid": "42863780",
+    "source": "news.gastro.org / Clinical Gastroenterology and Hepatology",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42863780/",
+    "date": "Nov 9, 2026",
+    "topic": "Eosinophilic Esophagitis",
+    "type": "Research",
+    "archivedFrom": "2026-11-30"
+  },
+  {
+    "title": "Vedolizumab may prolong time to first ulcerative colitis-related complication",
+    "oneLineSummary": "The randomized VERDICT treat-to-target trial reported that almost 60% achieved their assigned steroid-free target by 48 weeks and that targeting disease clearance prolonged time to a UC-related complication versus targeting symptomatic remission.",
+    "doi": "",
+    "pmid": "",
+    "source": "healio.com / UEG Week 2026 abstract",
+    "url": "https://www.healio.com/news/gastroenterology/20261109/vedolizumab-may-prolong-time-to-first-ulcerative-colitis-related-complication",
+    "date": "Nov 11, 2026",
+    "topic": "Ulcerative Colitis",
+    "type": "Research",
+    "archivedFrom": "2026-11-30"
+  },
+  {
+    "title": "Long-term data show durable functional cure after bepirovirsen for HBV",
+    "oneLineSummary": "This selected-responder conference analysis extends rather than replaces the primary B-Well result already in the Weekly archive and had no concurrent durability-stage comparator.",
+    "doi": "",
+    "pmid": "",
+    "source": "gastroendonews.com / The Liver Meeting 2026 abstract",
+    "url": "https://www.gastroendonews.com/Hepatology-in-Focus/Article/10-26/Bepirovirsen-Demonstrates-Durable-Functional-Cure-in-HBV/82138",
+    "date": "Nov 9, 2026",
+    "topic": "Hepatitis B",
+    "type": "Research",
+    "archivedFrom": "2026-11-30"
+  },
+  {
+    "title": "Medicare adds specialty code for physician nutrition specialists",
+    "oneLineSummary": "CMS specialty code F7 can now identify qualified physician nutrition specialists as a primary or secondary specialty and went live in Medicare systems on Oct.",
+    "doi": "",
+    "pmid": "",
+    "source": "news.gastro.org / CMS",
+    "url": "https://news.gastro.org/issues/2026/november-2026/medicare-adds-specialty-code-for-physician-nutrition-specialists/",
+    "date": "Nov 11, 2026",
+    "topic": "Nutrition / Practice Management",
+    "type": "News",
+    "archivedFrom": "2026-11-30"
+  },
+  {
     "title": "Global study links liver transplant to survival gains in severe ACLF",
     "oneLineSummary": "In the prospective 63-center CHANCE cohort of 995 adults, one-year mortality was 21% among recipients transplanted with ACLF grade 3 versus 88% among grade 3 patients declined for transplant; grade 2 rates were 11% and 73%.",
     "doi": "10.1016/j.jhep.2026.09.015",

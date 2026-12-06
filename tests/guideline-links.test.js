@@ -23,9 +23,9 @@ test("confirmed dead item-level link opens title-specific PubMed search, clearly
 
 test("valid item-level sources, including Guideline Central, are not overwritten", () => {
   const central = "https://www.guidelinecentral.com/guideline/13311/";
-  assert.deepEqual(resolveGuidelineLink({org:"ACG",title:"Colitis",url:central}),{url:central,label:"View source ↗"});
+  assert.deepEqual(resolveGuidelineLink({org:"ACG",title:"Colitis",url:central}),{url:central,label:"Open unverified source ↗"});
   const valid = "https://pubmed.ncbi.nlm.nih.gov/40121061/";
-  assert.deepEqual(resolveGuidelineLink({org:"AGA",title:"CADe",url:valid}),{url:valid,label:"View source ↗"});
+  assert.deepEqual(resolveGuidelineLink({org:"AGA",title:"CADe",url:valid}),{url:valid,label:"Open unverified source ↗"});
 });
 
 test("generic index or missing link uses title-specific lookup instead of misleading society landing page", () => {

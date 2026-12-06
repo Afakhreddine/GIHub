@@ -3218,6 +3218,656 @@ const scheduleResources = {
       "2026-late-breaking-abstracts.pdf"
     ],
     "quizGeneratedAt": "2026-11-20T16:30:00Z"
+  },
+  "mash-masld": {
+    "guidelines": [
+      {
+        "org": "AGA",
+        "year": "2026",
+        "month": "Mar",
+        "topic": "General GI",
+        "urgency": "High",
+        "title": "Clinical care pathway for the risk stratification and management of patients with MASLD",
+        "summary": "AGA guidance addressing Clinical care pathway for the risk stratification and management of patients with MASLD. Included in the repo-managed guideline library from society guidance pages with an item-level source link when available.",
+        "url": "https://gastro.org/clinical-guidance/clinical-care-pathway-for-the-risk-stratification-and-management-of-patients-with-masld/",
+        "status": "approved",
+        "sourceRepository": "clinical-guidelines-repository"
+      },
+      {
+        "org": "AASLD",
+        "year": "2023",
+        "month": "May",
+        "topic": "NAFLD/MASLD",
+        "urgency": "High",
+        "title": "AASLD Practice Guidance on the clinical assessment and management of nonalcoholic fatty liver disease",
+        "summary": "Comprehensive guidance on diagnosis and management of NAFLD emphasizing advances in noninvasive risk stratification and therapeutics.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36727674/",
+        "status": "approved",
+        "sourceRepository": "clinical-guidelines-repository"
+      }
+    ],
+    "newsAndArticles": [
+      {
+        "section": "News and Articles",
+        "title": "Zabopegdutide ‘acts quickly,’ delivering MASH resolution, fibrosis improvement at 48 weeks",
+        "oneLineSummary": "In a 67-patient phase 2 trial, fibrosis improved without worsening MASH in 50.0% with zabopegdutide versus 15.8% with placebo (P=.03), while MASH resolved without worsening fibrosis in 62.5% versus 5.3% (P<.001). The dual GLP-1/glucagon agonist is promising but investigational; this is a small conference report without a peer-reviewed paper or verified direct study link, and longer-term safety and clinical outcomes remain unknown. Source verified; AI-assisted summary requires human review before merge.",
+        "doi": "",
+        "pmid": "",
+        "source": "healio.com / The Liver Meeting 2026 abstract",
+        "sourceRepository": "weekly",
+        "url": "https://www.healio.com/news/gastroenterology/20261125/zabopegdutide-acts-quickly-delivering-mash-resolution-fibrosis-improvement-at-48-weeks",
+        "date": "Nov 25, 2026",
+        "topic": "MASH",
+        "type": "Research",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Two antihypertensive classes tied to lower liver-event risk in MASLD",
+        "oneLineSummary": "Cardiovascular and renal indications remain primary because baseline-only exposure, elastography-based outcomes, tertiary-center selection, and residual confounding preclude a causal liver-benefit claim.",
+        "doi": "10.1016/j.cgh.2026.09.041",
+        "pmid": "",
+        "source": "news.gastro.org / Clinical Gastroenterology and Hepatology",
+        "sourceRepository": "weeklyArchive",
+        "url": "https://doi.org/10.1016/j.cgh.2026.09.041",
+        "date": "Nov 3, 2026",
+        "topic": "MASLD",
+        "type": "Research",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Global consensus updates MASLD risk stratification, treatment initiation, and response monitoring",
+        "oneLineSummary": "Special commentary from the Global NASH/MASH Council updates consensus recommendations for MASLD/MASH risk stratification, treatment initiation, and monitoring response.",
+        "doi": "10.1016/j.cgh.2026.03.030",
+        "pmid": "",
+        "source": "Clinical Gastroenterology and Hepatology",
+        "sourceRepository": "weeklyArchive",
+        "url": "https://doi.org/10.1016/j.cgh.2026.03.030",
+        "date": "Sep 2026",
+        "topic": "MASLD",
+        "type": "Guideline",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "A 52-year-old male with type 2 diabetes mellitus (T2DM) and a BMI of 31 kg/m^2 presents for routine outpatient evaluation. Laboratory testing reveals ALT 24 U/L, AST 22 U/L, and platelets 210,000/µL. Calculation of his Fibrosis-4 (FIB-4) index yields a score of 0.95, placing him in the low-risk category (<1.3). According to AASLD Practice Guidance, what is the most appropriate management plan for this patient?",
+        "options": [
+          "A. Re-assess primary liver fibrosis risk using FIB-4 every 1 to 2 years, despite the normal serum ALT and low baseline FIB-4 score.",
+          "B. Immediately order a magnetic resonance elastography (MRE) to rule out subclinical bridging fibrosis masked by normal aminotransferases.",
+          "C. Discharge from liver disease monitoring, as a normal ALT combined with a FIB-4 <1.3 definitively excludes NASH and significant fibrosis.",
+          "D. Refer directly to a hepatologist for liver biopsy, because all patients with T2DM require histological staging regardless of non-invasive test results."
+        ],
+        "correct": "A",
+        "explanation": "High-risk individuals with T2DM or multiple metabolic risk factors require regular primary risk re-assessment every 1 to 2 years because FIB-4 performance can be less robust in diabetes and normal ALT does not rule out underlying disease.",
+        "hint": "Consider the recommended re-screening frequency for patients with high-risk metabolic comorbidities like T2DM."
+      },
+      {
+        "question": "A 58-year-old female with hypertension, dyslipidemia, and T2DM undergoes primary risk stratification for NAFLD in a primary care clinic. Her calculated FIB-4 score is 1.85, which falls into the indeterminate/intermediate risk category (1.3–2.67). She has no physical signs of chronic liver disease. According to the AASLD Guidance algorithm, what is the most appropriate next step in management?",
+        "options": [
+          "A. Immediately schedule a percutaneous liver biopsy to grade necroinflammatory activity and stage fibrosis.",
+          "B. Re-calculate the FIB-4 score in 3 to 5 years, as intermediate risk scores in primary care rarely progress.",
+          "C. Perform a secondary risk assessment using vibration-controlled transient elastography (VCTE) or an Enhanced Liver Fibrosis (ELF) test before determining the need for specialty referral.",
+          "D. Initiate off-label therapy with high-dose vitamin E (800 IU daily) and recheck FIB-4 in 6 months."
+        ],
+        "correct": "C",
+        "explanation": "Patients with an intermediate FIB-4 score should undergo secondary risk assessment with elastography or blood-based panels like ELF to further stratify disease severity before specialty referral.",
+        "hint": "Recall the sequential pathway for risk stratification when the initial blood-based biomarker score falls in the indeterminate zone."
+      },
+      {
+        "question": "A hepatology fellow is reviewing non-invasive test (NIT) panels to identify patients with 'at-risk' NASH (defined as biopsy-proven NASH with stage 2 or higher fibrosis) for clinical trial eligibility. Which of the following non-invasive test combinations defines a positive MEFIB index with a positive predictive value greater than 90% for detecting stage ≥ 2 fibrosis?",
+        "options": [
+          "A. FAST score ≥ 0.35 combined with CAP ≥ 288 dB/min",
+          "B. FIB-4 ≥ 1.3 combined with MRE ≥ 2.55 kPa",
+          "C. FIB-4 ≥ 2.67 combined with VCTE ≥ 8.0 kPa",
+          "D. FIB-4 ≥ 1.6 combined with MRE ≥ 3.3 kPa"
+        ],
+        "correct": "D",
+        "explanation": "MEFIB combines a FIB-4 score ≥ 1.6 with an MRE liver stiffness ≥ 3.3 kPa, yielding a positive predictive value over 90% for identifying at least stage 2 fibrosis.",
+        "hint": "Look for the specific combination of a blood-based calculation and an MRI-based elasticity measurement established for MEFIB."
+      },
+      {
+        "question": "A 50-year-old male with biopsy-confirmed nonalcoholic steatohepatitis (NASH) and stage 2 fibrosis (F2) presents to the gastroenterology clinic. He does not have diabetes mellitus or cardiovascular disease. Liver chemistries show ALT 68 U/L and AST 52 U/L. Which statement accurately reflects AASLD guidance statements regarding medical therapy for this non-diabetic patient?",
+        "options": [
+          "A. Metformin and ursodeoxycholic acid (UDCA) should be prescribed in combination due to demonstrated synergistic histological efficacy in NASH.",
+          "B. Vitamin E (800 IU daily of rrr-α-tocopherol) can be considered because it improves liver histology and NASH resolution, though it has no proven antifibrotic benefit.",
+          "C. Pioglitazone is the first-line pharmacotherapy recommended by AASLD specifically for non-diabetic NASH with stage 2 fibrosis.",
+          "D. Semaglutide should be initiated immediately because phase 2 trial data demonstrate significant regression of hepatic fibrosis compared to placebo."
+        ],
+        "correct": "B",
+        "explanation": "AASLD guidance notes that vitamin E improves histological activity and NASH resolution in select non-diabetic patients, despite lacking direct antifibrotic efficacy.",
+        "hint": "Distinguish between therapies that demonstrate NASH resolution versus those with proven direct antifibrotic effects, taking patient diabetic status into account."
+      },
+      {
+        "question": "A 61-year-old woman with NASH-related compensated cirrhosis (Child-Pugh A, no history of decompensation) and a past medical history of coronary artery disease has an LDL cholesterol level of 165 mg/dL. Her primary care physician discontinued her atorvastatin due to concerns regarding hepatotoxicity in cirrhosis. What is the AASLD guidance position regarding statin safety and use in this patient?",
+        "options": [
+          "A. Statins are safe and recommended for cardiovascular risk reduction in patients with NAFLD across the disease spectrum, including compensated cirrhosis.",
+          "B. Statins are strictly contraindicated in all patients with cirrhosis due to a high risk of drug-induced liver injury and decompensation.",
+          "C. Statin monotherapy should be replaced with fibrates or omega-3 fatty acids, which carry zero hepatic risk in cirrhotic patients.",
+          "D. Statins should only be used if serum aminotransferases are completely within normal limits and must be discontinued if ALT exceeds 30 U/L."
+        ],
+        "correct": "A",
+        "explanation": "AASLD guidance confirms statins are safe across the spectrum of NAFLD, including compensated cirrhosis, and are recommended to reduce cardiovascular mortality.",
+        "hint": "Consider AASLD's recommendations regarding dyslipidemia management and cardiovascular risk reduction in compensated advanced liver disease."
+      },
+      {
+        "question": "A 48-year-old male with biopsy-proven NASH and bridging fibrosis (stage 3) reports that he drinks 1 to 2 standard glasses of red wine per week. He asks if this light-to-moderate intake is safe or if it could impact his liver disease. Based on AASLD Practice Guidance, what advice should be given?",
+        "options": [
+          "A. Complete abstinence from alcohol is recommended for all patients with clinically significant hepatic fibrosis (≥F2).",
+          "B. Moderate alcohol consumption is permissible provided serum ALT levels remain below 30 U/L.",
+          "C. Alcohol restrictions only apply to patients with established decompensated cirrhosis or active hepatocellular carcinoma.",
+          "D. Light alcohol consumption (up to 20 g/day for men) is protective against fibrosis progression and should be continued."
+        ],
+        "correct": "A",
+        "explanation": "AASLD guidance explicitly states that patients with clinically significant hepatic fibrosis (≥F2) should abstain from alcohol completely due to synergistic risks of disease progression and malignancy.",
+        "hint": "Evaluate the guidance recommendations regarding alcohol intake as a cofactor for progression in fibrotic NAFLD."
+      },
+      {
+        "question": "A 44-year-old female with a BMI of 42 kg/m^2 is being evaluated by a multidisciplinary team for metabolic weight loss surgery. Further diagnostic evaluation reveals NASH cirrhosis complicated by past ascites (currently managed with diuretics) and small non-bleeding esophageal varices. How does the AASLD guidance categorize bariatric surgery in this clinical scenario?",
+        "options": [
+          "A. Sleeve gastrectomy is safe and routinely recommended in decompensated cirrhosis, whereas Roux-en-Y gastric bypass should be avoided.",
+          "B. Bariatric surgery is strongly indicated as a primary treatment to reverse decompensated NASH cirrhosis and eliminate portal hypertension.",
+          "C. Bariatric surgery is indicated provided the patient achieves a preoperative weight loss of at least 10% through diet and exercise.",
+          "D. Decompensated cirrhosis is an absolute contraindication for bariatric surgery due to increased postoperative mortality and unproven liver benefit, unless performed in conjunction with liver transplantation."
+        ],
+        "correct": "D",
+        "explanation": "AASLD guidance highlights decompensated cirrhosis as an absolute contraindication for standalone bariatric surgery due to high surgical morbidity and unproven standalone benefit.",
+        "hint": "Consider the safety profile and contraindications for surgical weight-loss interventions in the presence of portal hypertensive decompensation."
+      },
+      {
+        "question": "A 63-year-old male with long-standing T2DM and metabolic syndrome is evaluated for chronic liver disease. Vibration-controlled transient elastography (VCTE) is performed. According to AASLD guidance parameters, which liver stiffness measurement (LSM) threshold by VCTE is used to rule out advanced fibrosis, and which cutoff suggests advanced fibrosis?",
+        "options": [
+          "A. LSM <12 kPa rules out advanced fibrosis, while LSM ≥ 288 dB/min indicates cirrhosis.",
+          "B. LSM <8 kPa is the rule-out cutoff; LSM ≥ 12 kPa suggests advanced fibrosis, but positive predictive value is limited.",
+          "C. LSM <3.3 kPa rules out advanced fibrosis, while LSM ≥ 5.0 kPa indicates cirrhosis.",
+          "D. LSM <1.3 kPa rules out advanced fibrosis, while LSM ≥ 3.48 kPa indicates cirrhosis."
+        ],
+        "correct": "B",
+        "explanation": "AASLD parameters establish that VCTE LSM <8 kPa excludes advanced fibrosis, while 8–12 kPa represents intermediate risk, ≥ 12 kPa suggests advanced fibrosis, and ≥ 20 kPa can help rule in cirrhosis, but elevated stiffness alone is not a definitive diagnosis.",
+        "hint": "Distinguish between the units and cut points used for ultrasound-based elastography (VCTE) versus magnetic resonance elastography (MRE)."
+      },
+      {
+        "question": "A 55-year-old patient undergoing neoadjuvant chemotherapy for colorectal liver metastases develops pronounced hepatic necroinflammation and steatohepatitis on liver histology prior to scheduled resection. Which of the following chemotherapeutic agents is specifically documented to induce steatohepatitis through mechanisms involving mitochondrial dysfunction and impaired autophagy?",
+        "options": [
+          "A. Methotrexate",
+          "B. Irinotecan",
+          "C. 5-Fluorouracil (5-FU)",
+          "D. Tamoxifen"
+        ],
+        "correct": "B",
+        "explanation": "Irinotecan is specifically associated with chemotherapy-associated steatohepatitis (CASH) via mechanisms including ERK activation, mitochondrial dysfunction, and impaired autophagy.",
+        "hint": "Look for the specific oncology agent associated with chemotherapy-associated steatohepatitis (CASH) mediated by autophagy disruption and mitochondrial injury."
+      },
+      {
+        "question": "A 56-year-old patient is diagnosed with NASH cirrhosis during evaluation for portal hypertension. His 30-year-old asymptomatic son visits the clinic and asks if he should be evaluated for liver disease. According to AASLD guidance, what familial risk and screening recommendation are given for first-degree relatives of patients with NASH cirrhosis?",
+        "options": [
+          "A. General population screening guidelines apply; first-degree relatives should only be screened if serum ALT levels exceed 50 U/L.",
+          "B. First-degree relatives have no increased risk unless they share identical PNPLA3 gene mutations; screening is not recommended.",
+          "C. First-degree relatives should immediately undergo routine liver biopsy because genetic risk factors cause accelerated rapid fibrosis without early clinical signs.",
+          "D. First-degree relatives have approximately 12-fold greater risk of advanced fibrosis; counsel the son and offer screening for advanced hepatic fibrosis."
+        ],
+        "correct": "D",
+        "explanation": "AASLD guidance notes a 12-fold higher risk of advanced fibrosis in first-degree relatives of patients with NASH cirrhosis; the guidance recommends counseling and offering screening for advanced hepatic fibrosis.",
+        "hint": "Recall the specific screening recommendations and relative risk multiplier for immediate family members of probands with NASH cirrhosis."
+      }
+    ],
+    "resourceStatus": "approved",
+    "quizStatus": "repo-managed-complete",
+    "quizSourcePdfs": [
+      "aasld-nafld-practice-guidance-2023.pdf"
+    ],
+    "resourceNotes": "Quiz: original 2023 AASLD NAFLD practice guidance (source-PDF audited); newer 2026 AGA MASLD care pathway remains a separate approved reading and is not represented by these questions. New source candidates remain in Schedule Review.",
+    "quizGeneratedAt": "2026-11-30T20:50:00Z"
+  },
+  "acute-liver-failure": {
+    "guidelines": [
+      {
+        "org": "AASLD",
+        "year": "2011",
+        "month": "March",
+        "topic": "Acute Liver Failure",
+        "urgency": "High",
+        "title": "The Management of Acute Liver Failure: Update 2011",
+        "summary": "Thorough update on acute liver failure management covering etiologies, diagnosis, therapies, intensive care management, and transplantation.",
+        "url": "https://www.aasld.org/sites/default/files/2023-03/Acute%20Liver%20Failure%20Update2011.pdf",
+        "status": "approved",
+        "sourceRepository": "clinical-guidelines-repository"
+      },
+      {
+        "org": "ACG",
+        "year": "2023",
+        "month": "July",
+        "topic": "Acute Liver Failure",
+        "urgency": "High",
+        "title": "ACG Clinical Guideline: Acute Liver Failure Guidelines",
+        "summary": "Updated guidelines for identification, treatment, and management of acute liver failure representing official ACG practice recommendations.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37377263/",
+        "status": "approved",
+        "sourceRepository": "clinical-guidelines-repository"
+      }
+    ],
+    "newsAndArticles": [],
+    "quiz": [
+      {
+        "question": "A 32-year-old woman with no known pre-existing liver disease presents with new-onset fatigue, mild jaundice, and confusion. Diagnostic evaluation reveals a prothrombin time prolonged by 5 seconds (INR 1.8) and Grade I encephalopathy. Based on the 2011 AASLD position paper, which immediate disposition decision is mandated?",
+        "options": [
+          "A. Discharge with close outpatient follow-up until viral serologies and drug screens return",
+          "B. Transfer to a step-down unit with outpatient transplant evaluation scheduled for next week",
+          "C. Immediate administration of high-dose systemic corticosteroids on a general medical floor",
+          "D. Hospital admission and prompt contact with a liver transplant center for early transfer planning"
+        ],
+        "correct": "D",
+        "explanation": "The combination of altered sensorium and an INR ≥ 1.5 establishes the diagnosis of acute liver failure, requiring hospital admission and early contact with a transplant facility before neurological progression increases transport risk.",
+        "hint": "Consider the key laboratory threshold for coagulopathy alongside altered sensorium that defines this condition and dictates mandatory triage."
+      },
+      {
+        "question": "A 24-year-old male is brought to the emergency department approximately 3 hours after intentionally ingesting 15 grams of acetaminophen. He is alert and oriented without encephalopathy. Which initial management strategy aligns with AASLD recommendations?",
+        "options": [
+          "A. Delay N-acetylcysteine administration until activated charcoal has completed gastrointestinal transit",
+          "B. Administer activated charcoal orally, followed promptly by N-acetylcysteine (NAC) administration",
+          "C. Administer N-acetylcysteine alone while withholding activated charcoal to avoid decreasing NAC absorption",
+          "D. Perform gastric lavage with penicillamine and withhold N-acetylcysteine until serum drug levels peak"
+        ],
+        "correct": "B",
+        "explanation": "Activated charcoal provides GI decontamination when given within 3 to 4 hours of overdose, and administering it immediately prior to NAC does not reduce NAC efficacy.",
+        "hint": "Focus on the interaction and timing between gastrointestinal decontamination agents and the specific overdose antidote."
+      },
+      {
+        "question": "A 45-year-old wild mushroom foraging enthusiast presents with severe watery diarrhea, acute liver failure, and coagulopathy 18 hours after consuming wild mushrooms. Which pharmacologic regimen should be considered according to AASLD recommendations?",
+        "options": [
+          "A. Prophylactic phenytoin combined with oral lactulose purging",
+          "B. Intravenous Penicillin G and N-acetylcysteine",
+          "C. Continuous intravenous prostacyclin infusion alone",
+          "D. Oral L-ornithine L-aspartate and high-dose prednisone"
+        ],
+        "correct": "B",
+        "explanation": "Guidelines support considering intravenous Penicillin G alongside N-acetylcysteine in suspected *Amanita phalloides* poisoning, despite a lack of controlled trial evidence.",
+        "hint": "Identify the traditional antibiotic antidote often combined with antioxidant support in amatoxin toxicity."
+      },
+      {
+        "question": "A 19-year-old woman presents with acute liver failure, Coombs-negative hemolytic anemia, marked hyperbilirubinemia (total bilirubin 24 mg/dL), and acute kidney injury. Which rapid laboratory finding provides the most reliable early diagnostic clue pointing to Wilson disease over other causes of acute liver failure?",
+        "options": [
+          "A. A serum ceruloplasmin level in the lower half of the normal reference range",
+          "B. A total bilirubin (mg/dL) to alkaline phosphatase (IU/L) ratio greater than 2.0",
+          "C. An elevated serum uric acid level exceeding 12 mg/dL",
+          "D. A markedly elevated serum alkaline phosphatase level greater than 3,500 IU/L"
+        ],
+        "correct": "B",
+        "explanation": "A total bilirubin to alkaline phosphatase ratio exceeding 2.0 serves as a rapid, reliable indirect indicator of fulminant Wilson disease while definitive tissue or copper testing is pending.",
+        "hint": "Look for a biochemical ratio comparing a markedly elevated pigment marker to a characteristically low serum enzyme."
+      },
+      {
+        "question": "A 31-year-old primigravida at 35 weeks gestation presents with jaundice, hypoglycemia, hypertension, severe coagulopathy, and Grade II encephalopathy. Abdominal imaging confirms diffuse microvesicular steatosis. What is the definitive initial step in managing this patient?",
+        "options": [
+          "A. Expeditious delivery of the infant",
+          "B. Continuous plasma exchange while continuing the pregnancy to term",
+          "C. Administration of high-dose intravenous methylprednisolone for 7 days",
+          "D. Immediate orthotopic liver transplantation without delivery"
+        ],
+        "correct": "A",
+        "explanation": "Prompt delivery of the fetus is critical in acute fatty liver of pregnancy or HELLP syndrome, as maternal hepatic failure typically resolves rapidly post-partum.",
+        "hint": "Recall the definitive obstetric intervention required to initiate maternal hepatic recovery in third-trimester metabolic liver crises."
+      },
+      {
+        "question": "A 38-year-old man with acute liver failure rapidly progresses to Grade III hepatic encephalopathy. His serum ammonia level is 185 µmol/L, and he requires norepinephrine to maintain mean arterial pressure. According to AASLD guidelines, which prophylactic intervention is recommended to reduce his risk of cerebral edema?",
+        "options": [
+          "A. Prophylactic administration of intravenous phenytoin at a load of 15 mg/kg",
+          "B. Prophylactic daily mannitol infusions every 6 hours regardless of intracranial pressure",
+          "C. Prophylactic continuous hyperventilation to maintain PaCO_2 between 20–25 mmHg",
+          "D. Prophylactic induction of hypernatremia with hypertonic saline to a target sodium level of 145–155 mEq/L"
+        ],
+        "correct": "D",
+        "explanation": "AASLD guidelines explicitly recommend hypertonic saline to maintain serum sodium between 145–155 mEq/L in patients at highest risk for cerebral edema (serum ammonia >150 µmol/L, Grade III/IV encephalopathy, or vasopressor dependence).",
+        "hint": "Target an electrolyte parameter using hypertonic solution in patients meeting high-risk criteria such as ammonia >150 µmol/L."
+      },
+      {
+        "question": "An intubated 29-year-old patient with Grade IV hepatic encephalopathy secondary to acute liver failure exhibits sudden pupillary sluggishness and decerebrate posturing. An ICP monitor confirms an acute spike in intracranial pressure to 32 mmHg. Which immediate first-line pharmacologic bolus is indicated?",
+        "options": [
+          "A. Dexamethasone 20 mg IV",
+          "B. L-ornithine L-aspartate 20 g IV",
+          "C. Sodium bicarbonate 100 mEq IV",
+          "D. Mannitol 0.5–1.0 g/kg IV"
+        ],
+        "correct": "D",
+        "explanation": "Intravenous mannitol (0.5–1.0 g/kg) is recommended as first-line osmotic therapy for acute spikes in intracranial pressure or clinical signs of herniation.",
+        "hint": "Consider the established first-line hyperosmolar agent used to manage acute intracranial hypertension spikes."
+      },
+      {
+        "question": "A 42-year-old woman hospitalized with acute liver failure has an INR of 3.6 and a platelet count of 38,000/µL. She is alert, hemodynamically stable, and has no active hemorrhage or planned invasive procedures. Which management strategy for her coagulopathy is recommended by AASLD guidelines?",
+        "options": [
+          "A. Prophylactic administration of recombinant activated factor VII (rFVIIa) to normalize the INR",
+          "B. Routine administration of subcutaneous Vitamin K, while withholding prophylactic fresh frozen plasma and platelet transfusions",
+          "C. Immediate transfusion of fresh frozen plasma to reduce the INR below 1.5",
+          "D. Prophylactic transfusion of platelets to keep the platelet count above 50,000/µL"
+        ],
+        "correct": "B",
+        "explanation": "AASLD guidelines recommend administering Vitamin K to correct potential deficiency, while restricting plasma and platelet transfusions to patients with active bleeding or planned invasive procedures.",
+        "hint": "Determine whether routine blood product correction is indicated in the absence of active bleeding or invasive procedures."
+      },
+      {
+        "question": "A 50-year-old patient with acute liver failure remains hypotensive with a mean arterial pressure (MAP) of 55 mmHg despite volume resuscitation with normal saline. Which vasopressor agent is considered first-line to achieve the recommended target MAP of ≥ 75 mmHg?",
+        "options": [
+          "A. High-dose Dopamine",
+          "B. Isoproterenol",
+          "C. Norepinephrine",
+          "D. Phenylephrine"
+        ],
+        "correct": "C",
+        "explanation": "The 2011 paper notes no trials establishing an optimal ALF vasopressor regimen; US/UK consensus favors norepinephrine because it effectively restores systemic vascular resistance while minimizing tachycardia and preserving splanchnic blood flow.",
+        "hint": "Identify the primary vasopressor that restores vascular tone while limiting reflex tachycardia and sparing splanchnic perfusion."
+      },
+      {
+        "question": "A 28-year-old woman with acute liver failure of non-acetaminophen etiology presents with Grade II encephalopathy. According to the King's College Hospital criteria listed in the 2011 AASLD position paper, which single clinical finding independently fulfills criteria for emergency liver transplantation listing?",
+        "options": [
+          "A. Duration of jaundice for 3 days prior to the onset of encephalopathy",
+          "B. An INR exceeding 6.5 in the presence of encephalopathy",
+          "C. A serum bilirubin level of 12 mg/dL",
+          "D. Patient age between 18 and 35 years"
+        ],
+        "correct": "B",
+        "explanation": "In non-acetaminophen liver failure, an INR > 6.5 with encephalopathy present independently satisfies the King's College criteria for emergency liver transplantation listing.",
+        "hint": "Differentiate between single major lab thresholds and combinations of minor criteria in non-acetaminophen King's College Hospital scoring."
+      }
+    ],
+    "resourceStatus": "approved",
+    "quizStatus": "repo-managed-complete",
+    "quizSourcePdfs": [
+      "aasld-acute-liver-failure-update-2011.pdf"
+    ],
+    "resourceNotes": "Quiz: original AASLD 2011 ALF position paper (source-PDF audited). Recommendations reflect the 2011 document; consult the separate approved 2023 ACG guideline for newer practice. New source candidates remain in Schedule Review.",
+    "quizGeneratedAt": "2026-11-30T20:50:00Z"
+  },
+  "guyana-recap": {
+    "guidelines": [],
+    "newsAndArticles": [],
+    "quiz": [],
+    "resourceStatus": "pending",
+    "quizStatus": "pending-session-materials",
+    "quizSourcePdfs": []
+  },
+  "gi-tract-cancers-screening": {
+    "guidelines": [
+      {
+        "org": "ACG",
+        "year": "2021",
+        "month": "March",
+        "topic": "Colorectal Cancer Screening",
+        "urgency": "High",
+        "title": "ACG Clinical Guidelines: Colorectal Cancer Screening 2021",
+        "summary": "Updated guidelines for colorectal cancer screening including recommendations for average-risk individuals and quality indicators.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33657038/",
+        "status": "approved",
+        "sourceRepository": "clinical-guidelines-repository"
+      },
+      {
+        "org": "ACG",
+        "year": "2025",
+        "month": "Mar",
+        "topic": "Diagnosis and Management of Gastric Premalignant Conditions",
+        "urgency": "High",
+        "title": "ACG Clinical Guideline: Diagnosis and Management of Gastric Premalignant Conditions",
+        "summary": "ACG guidance addressing Diagnosis and Management of Gastric Premalignant Conditions. Included in the repo-managed guideline library from society guidance pages with an item-level source link when available.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40072510/",
+        "status": "approved",
+        "sourceRepository": "clinical-guidelines-repository"
+      }
+    ],
+    "newsAndArticles": [
+      {
+        "section": "News and Articles",
+        "title": "Participation in stool-based screening program cut colorectal cancer mortality by 43%",
+        "oneLineSummary": "Organized stool testing and better completion may produce meaningful population benefit, but the 43% estimate depends on adherence and contamination adjustments and is not the original intent-to-treat effect.",
+        "doi": "10.1001/jamanetworkopen.2026.29856",
+        "pmid": "",
+        "source": "healio.com / JAMA Network Open",
+        "sourceRepository": "weeklyArchive",
+        "url": "https://doi.org/10.1001/jamanetworkopen.2026.29856",
+        "date": "Nov 5, 2026",
+        "topic": "Colorectal Cancer Screening",
+        "type": "Research",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Risk Factors of Proximal and Distal Advanced Colorectal Conventional and Serrated Neoplasia in Adults Younger Than 50 Years of Age",
+        "oneLineSummary": "Family history of colorectal cancer was associated with right-sided advanced neoplasia (OR 1.62); these associations may inform risk discussions but do not establish causality or change screening eligibility on their own.",
+        "doi": "10.14309/ajg.0000000000003950",
+        "pmid": "",
+        "source": "American Journal of Gastroenterology (October 2026 print issue; user-shared article page)",
+        "sourceRepository": "weeklyArchive",
+        "url": "https://doi.org/10.14309/ajg.0000000000003950",
+        "date": "Oct 2026",
+        "topic": "Colorectal Cancer Prevention",
+        "type": "Research",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Incomplete intestinal metaplasia progressed to gastric cancer sevenfold faster, analysis finds",
+        "oneLineSummary": "Across 83 prevalence studies plus progression cohorts, incomplete intestinal metaplasia accounted for 53% of confirmed cases and progressed at 12.15 versus 1.73 gastric cancers per 1,000 person-years for complete metaplasia, while limited versus extensive disease rates did not di",
+        "doi": "",
+        "pmid": "42680048",
+        "source": "news.gastro.org",
+        "sourceRepository": "weeklyArchive",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42680048/",
+        "date": "Sep 25, 2026",
+        "topic": "Gastric Intestinal Metaplasia",
+        "type": "Research",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Colonoscopy screening lowered colorectal cancer incidence 19% over 13 years",
+        "oneLineSummary": "CRC risk was 1.46% with invitation versus 1.80% without invitation (19% relative reduction; 0.34-percentage-point absolute reduction; number needed to invite 294); only 42% of invitees underwent colonoscopy.",
+        "doi": "",
+        "pmid": "",
+        "source": "news.gastro.org",
+        "sourceRepository": "weeklyArchive",
+        "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)00508-8/abstract",
+        "date": "Sep 2, 2026",
+        "topic": "Colorectal Cancer Screening",
+        "type": "Research",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Positive interval FIT after colonoscopy supports offering repeat colonoscopy",
+        "oneLineSummary": "Cumulative PCCRC incidence was 3.02% after a positive interval FIT versus 0.47% with no interval FIT and 0.17% with a negative interval FIT, supporting repeat colonoscopy after a positive interval FIT despite a recent colonoscopy.",
+        "doi": "",
+        "pmid": "",
+        "source": "GI & Hepatology News",
+        "sourceRepository": "weeklyArchive",
+        "url": "https://www.cghjournal.org/article/S1542-3565(26)00353-8/fulltext",
+        "date": "Jun 12, 2026",
+        "topic": "Colorectal Cancer Screening",
+        "type": "Research",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Lynch syndrome surveillance linked to lower mortality, but not fewer cancers",
+        "oneLineSummary": "More frequent surveillance was not associated with lower colorectal cancer incidence or fewer late-stage cancers.",
+        "doi": "10.1136/gutjnl-2025-337379",
+        "pmid": "",
+        "source": "news.gastro.org",
+        "sourceRepository": "weeklyArchive",
+        "url": "https://doi.org/10.1136/gutjnl-2025-337379",
+        "date": "Aug 27, 2026",
+        "topic": "Hereditary Colorectal Cancer",
+        "type": "Research",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      },
+      {
+        "section": "News and Articles",
+        "title": "Daily consumption of sugary drinks linked to more than double risk for gastric cancer",
+        "oneLineSummary": "Daily consumption was associated with HR 2.45 (95% CI 1.49-4.04) for gastric cancer.",
+        "doi": "",
+        "pmid": "",
+        "source": "healio.com",
+        "sourceRepository": "weeklyArchive",
+        "url": "https://www.ghadvances.org/article/S2772-5723(26)00218-9/fulltext",
+        "date": "Aug 27, 2026",
+        "topic": "Gastric Cancer Prevention",
+        "type": "Research",
+        "status": "approved",
+        "addedBy": "published-weekly-reuse"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "A 46-year-old asymptomatic male presents for a routine wellness examination. He has no personal or family history of colorectal cancer (CRC), polyps, or inflammatory bowel disease. He asks whether he should begin CRC screening now or wait until age 50. According to the 2021 ACG Colorectal Cancer Screening Guidelines, which statement accurately describes the recommendation for this patient?",
+        "options": [
+          "A. CRC screening is strongly recommended starting at age 45 based on high-quality evidence from randomized controlled trials.",
+          "B. CRC screening at age 45 is strongly recommended only if using stool-based noninvasive modalities.",
+          "C. CRC screening is suggested starting at age 45 based on a conditional recommendation with very low-quality evidence.",
+          "D. CRC screening should be deferred until age 50 because guidelines issue a strong recommendation against screening younger average-risk adults."
+        ],
+        "correct": "C",
+        "explanation": "The guidelines updated the starting age by offering a conditional suggestion for ages 45–49 due to rising early-onset CRC incidence, whereas a strong recommendation applies to ages 50–75.",
+        "hint": "Consider the distinction between strong recommendations based on moderate evidence and conditional suggestions based on lower quality evidence."
+      },
+      {
+        "question": "A 52-year-old asymptomatic man with average risk for colorectal cancer undergoes counseling regarding screening options. Which pair of modalities and screening intervals represents the primary screening tests recommended by the ACG guidelines?",
+        "options": [
+          "A. CT colonography every 5 years or fecal immunochemical test (FIT) every 1 year.",
+          "B. Colonoscopy every 10 years or fecal immunochemical test (FIT) every 1 year.",
+          "C. Colonoscopy every 5 years or fecal immunochemical test (FIT) every 2 years.",
+          "D. Multitarget stool DNA test every 3 years or flexible sigmoidoscopy every 5 years."
+        ],
+        "correct": "B",
+        "explanation": "The guidelines designate colonoscopy every 10 years and annual FIT as the two primary screening modalities for average-risk individuals.",
+        "hint": "Recall which two modalities are highlighted as direct 1-step or noninvasive 2-step first-line options in US practice."
+      },
+      {
+        "question": "A 38-year-old asymptomatic man presents for colorectal cancer screening consultation. His father was diagnosed with colon cancer at age 52. He has no other family members with gastrointestinal malignancies or polyps. What is the recommended screening strategy for this patient?",
+        "options": [
+          "A. Initiate screening colonoscopy at age 40 and repeat every 5 years if normal.",
+          "B. Initiate annual FIT screening at age 40 and perform colonoscopy only if positive.",
+          "C. Initiate screening colonoscopy at age 42 and repeat every 10 years if normal.",
+          "D. Initiate screening colonoscopy at age 50 and repeat every 5 years."
+        ],
+        "correct": "A",
+        "explanation": "For individuals with a first-degree relative diagnosed with CRC before age 60, screening should begin at age 40 or 10 years before the relative's age at diagnosis (whichever is earlier), with colonoscopy repeated every 5 years.",
+        "hint": "Compare the rule for 10 years prior to the relative's diagnosis against the absolute lower age threshold for early initiation."
+      },
+      {
+        "question": "A 42-year-old woman requests guidance regarding colorectal cancer screening. Her mother was diagnosed with an advanced adenomatous polyp at age 65. She has no other family history of polyps or cancer. Which approach aligns with ACG guideline recommendations?",
+        "options": [
+          "A. Defer all screening until age 50 and follow standard average-risk guidelines.",
+          "B. Initiate screening at age 55 with colonoscopy every 5 years.",
+          "C. Initiate screening at age 40 and resume average-risk screening recommendations if initial evaluation is normal.",
+          "D. Initiate screening at age 40 and repeat colonoscopy every 5 years continuously."
+        ],
+        "correct": "C",
+        "explanation": "Individuals with a single first-degree relative diagnosed with CRC or an advanced polyp at age 60 or older should start screening at age 40 and then follow average-risk screening recommendations. The 10-years-before-relative rule applies when the relative was diagnosed before age 60 (or when at least two first-degree relatives are affected), not to this case.",
+        "hint": "Think about how the age threshold of 60 in a first-degree relative affects post-baseline rescreening intervals."
+      },
+      {
+        "question": "An endoscopist reviews performance metrics for screening colonoscopies performed in average-risk individuals. Which set of benchmarks meets all minimum priority quality indicator thresholds established in the ACG guidelines?",
+        "options": [
+          "A. Adenoma detection rate of at least 25% overall, cecal intubation rate of at least 95%, and withdrawal time of at least 6 minutes.",
+          "B. Adenoma detection rate of at least 20% overall, cecal intubation rate of at least 90%, and withdrawal time of at least 5 minutes.",
+          "C. Adenoma detection rate of at least 15% overall, cecal intubation rate of at least 90%, and withdrawal time of at least 8 minutes.",
+          "D. Adenoma detection rate of at least 35% overall, cecal intubation rate of at least 99%, and withdrawal time of at least 10 minutes."
+        ],
+        "correct": "A",
+        "explanation": "These figures reflect the established minimum priority quality indicator thresholds required for effective mucosal inspection and cancer prevention during screening colonoscopies.",
+        "hint": "Recall the benchmark percentage for adenoma detection across a mixed-gender average-risk population."
+      },
+      {
+        "question": "A 62-year-old man undergoes a multitarget stool DNA test that returns positive. Subsequent colonoscopy is complete to the cecum with excellent bowel preparation, and no polyps or lesions are identified. He is completely asymptomatic. What is the recommended next step in management?",
+        "options": [
+          "A. Order an esophagogastroduodenoscopy to evaluate for occult upper gastrointestinal tract tumors.",
+          "B. Obtain a CT scan of the abdomen and pelvis to evaluate for extracolonic malignancy.",
+          "C. Perform no additional diagnostic workup and resume rescreening at the standard recommended interval.",
+          "D. Schedule a repeat colonoscopy in 1 year to evaluate for missed right-sided sessile serrated lesions."
+        ],
+        "correct": "C",
+        "explanation": "Longitudinal studies show that aerodigestive cancer risk is not elevated following a false-positive stool DNA test with a high-quality negative colonoscopy, making upper endoscopy or imaging unnecessary.",
+        "hint": "Focus on whether long-term evidence supports extra-colonic or upper GI workups following a negative index colonoscopy."
+      },
+      {
+        "question": "A 56-year-old man with a 10-year cardiovascular disease risk of 12% and no history of gastrointestinal bleeding asks if taking daily low-dose aspirin will allow him to forego his scheduled screening colonoscopy. How should the clinician counsel this patient based on ACG guidelines?",
+        "options": [
+          "A. Switch the patient to annual stool testing, as chemoprevention is effective only when combined with noninvasive tests.",
+          "B. Advise that low-dose aspirin provides equivalent CRC reduction to colonoscopy, allowing screening to be deferred.",
+          "C. Discontinue aspirin chemoprevention entirely, as aspirin has been shown to increase long-term colorectal cancer mortality.",
+          "D. Recommend low-dose aspirin for cardiovascular and long-term CRC chemoprevention, but emphasize that aspirin cannot substitute for CRC screening."
+        ],
+        "correct": "D",
+        "explanation": "ACG conditionally suggests low-dose aspirin for CRC prevention in adults aged 50–69 with elevated cardiovascular risk, but explicitly recommends against using aspirin as a substitute for screening.",
+        "hint": "Differentiate between primary cardiovascular primary prevention recommendations and primary cancer screening guidelines."
+      },
+      {
+        "question": "A 58-year-old woman refuses all endoscopic and stool-based screening modalities and inquires about a blood test for methylated Septin 9. Which response reflects the ACG guideline recommendation regarding this test?",
+        "options": [
+          "A. Suggest against using Septin 9 for colorectal cancer screening.",
+          "B. Approve Septin 9 testing provided it is repeated annually alongside liver function panels.",
+          "C. Recommend Septin 9 as a primary blood-based screening test every 3 years.",
+          "D. Recommend Septin 9 as an equivalent alternative to multitarget stool DNA testing."
+        ],
+        "correct": "A",
+        "explanation": "ACG conditionally suggests against the Septin 9 blood assay because of its low overall sensitivity for CRC (approximately 48%) and very low sensitivity for advanced adenomas (11%).",
+        "hint": "Consider the test's reported sensitivity for precancerous advanced adenomas compared to stool-based testing."
+      },
+      {
+        "question": "A 54-year-old average-risk individual declines both colonoscopy and annual FIT screening. Which alternative screening test is paired with its appropriate ACG-suggested interval?",
+        "options": [
+          "A. Colon capsule every 1 year.",
+          "B. Multitarget stool DNA test every 3 years.",
+          "C. CT colonography every 10 years.",
+          "D. Flexible sigmoidoscopy every 2 years."
+        ],
+        "correct": "B",
+        "explanation": "The guideline suggests a 3-year interval for multitarget stool DNA testing among average-risk individuals who decline primary modalities.",
+        "hint": "Recall the recommended frequency for the commercially available combined stool DNA and immunochemical assay."
+      },
+      {
+        "question": "A primary care health network aims to reduce loss-to-follow-up among average-risk patients who have positive non-colonoscopy screening tests (such as FIT). Which strategy is explicitly suggested by ACG guidelines to improve completion of follow-up colonoscopy?",
+        "options": [
+          "A. Ordering a secondary noninvasive blood test to confirm positivity before referring for colonoscopy.",
+          "B. Relying strictly on opportunistic patient-initiated scheduling without systematic reminders.",
+          "C. Utilizing patient navigation, provider interventions, and mail or phone reminders.",
+          "D. Repeating the FIT test immediately to rule out a false-positive result."
+        ],
+        "correct": "C",
+        "explanation": "The guidelines suggest structured outreach including patient navigation, reminders, and clinical decision support tools to ensure completion of the screening cascade.",
+        "hint": "Identify multi-component health system outreach strategies that guide patients through two-step screening processes."
+      }
+    ],
+    "resourceStatus": "approved",
+    "quizStatus": "repo-managed-complete",
+    "quizSourcePdfs": [
+      "acg-crc-screening-2021.pdf"
+    ],
+    "resourceNotes": "Quiz: original 2021 ACG colorectal cancer screening guideline (source-PDF audited). Questions cover colorectal screening, not the separate approved gastric premalignant-conditions guideline or unreviewed candidate articles. New source candidates remain in Schedule Review.",
+    "quizGeneratedAt": "2026-11-30T20:50:00Z"
+  },
+  "liver-board-review": {
+    "guidelines": [],
+    "newsAndArticles": [],
+    "quiz": [],
+    "resourceStatus": "pending",
+    "quizStatus": "pending-session-materials",
+    "quizSourcePdfs": []
+  },
+  "fellow-research-qi-update": {
+    "guidelines": [],
+    "newsAndArticles": [],
+    "quiz": [],
+    "resourceStatus": "pending",
+    "quizStatus": "pending-session-materials",
+    "quizSourcePdfs": []
   }
 };
 

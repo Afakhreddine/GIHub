@@ -40,13 +40,14 @@ test("schedule review queues new guideline and article candidates but not truste
       ],
       newsAndArticles:[
         { title:"Already approved archive card", url:"https://example.com/archive", sourceRepository:"weekly-archive" },
-        { title:"New online candidate", url:"https://example.com/new", sourceRepository:"targeted-online-pull" },
+        { title:"New online candidate", url:"https://example.com/new", sourceRepository:"targeted-online-pull", status:"candidate" },
+        { title:"Prior approved targeted article", url:"https://example.com/previous", sourceRepository:"targeted-online-pull", status:"approved" },
       ],
     },
   };
   const allItems = flattenScheduleResources(resources);
   const reviewItems = flattenScheduleReviewItems(resources, new Set(["topic-a"]));
-  assert.equal(allItems.length, 4);
+  assert.equal(allItems.length, 5);
   assert.deepEqual(reviewItems.map(item => item.title), ["New guideline candidate", "New online candidate"]);
 });
 
@@ -54,22 +55,22 @@ test("schedule review defaults to the current published schedule slugs", () => {
   const resources = {
     "stomach-pathology": {
       newsAndArticles:[
-        { title:"Old September card", url:"https://example.com/old", sourceRepository:"targeted-online-pull" },
+        { title:"Old September card", url:"https://example.com/old", sourceRepository:"targeted-online-pull", status:"candidate" },
       ],
     },
-    "portal-hypertension": {
+    "mash-masld": {
       newsAndArticles:[
-        { title:"Pending November lecture card", url:"https://example.com/portal", sourceRepository:"targeted-online-pull" },
+        { title:"Pending December lecture card", url:"https://example.com/mash", sourceRepository:"targeted-online-pull", status:"candidate" },
       ],
     },
-    "appendix-and-anus-pathology": {
+    "acute-liver-failure": {
       newsAndArticles:[
-        { title:"Current November card", url:"https://example.com/current", sourceRepository:"targeted-online-pull" },
+        { title:"Current December card", url:"https://example.com/current", sourceRepository:"targeted-online-pull", status:"candidate" },
       ],
     },
   };
   const items = flattenScheduleReviewItems(resources);
-  assert.deepEqual(items.map(item => item.title), ["Pending November lecture card", "Current November card"]);
+  assert.deepEqual(items.map(item => item.title), ["Pending December lecture card", "Current December card"]);
 
 });
 
@@ -88,9 +89,9 @@ test("schedule review filters and publication readiness mirror weekly review", (
   const resources = {
     "topic-a": {
       newsAndArticles:[
-        { title:"New stomach candidate", url:"https://example.com/a", source:"Journal", sourceRepository:"targeted-online-pull" },
-        { title:"New bleeding candidate", url:"https://example.com/b", source:"Journal", sourceRepository:"targeted-online-pull" },
-        { title:"New liver candidate", url:"https://example.com/c", source:"Journal", sourceRepository:"targeted-online-pull" },
+        { title:"New stomach candidate", url:"https://example.com/a", source:"Journal", sourceRepository:"targeted-online-pull", status:"candidate" },
+        { title:"New bleeding candidate", url:"https://example.com/b", source:"Journal", sourceRepository:"targeted-online-pull", status:"candidate" },
+        { title:"New liver candidate", url:"https://example.com/c", source:"Journal", sourceRepository:"targeted-online-pull", status:"candidate" },
       ],
     },
   };

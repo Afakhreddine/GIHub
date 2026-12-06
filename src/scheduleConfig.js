@@ -4,21 +4,22 @@
 // source-based quizzes are pending. Leave non-topic events without a slug.
 // Slugs must be lowercase, hyphenated, no special characters.
 
-export const CALENDAR_MONTH = "November 2026";
+export const CALENDAR_MONTH = "December 2026";
 
 export const CALENDAR_EVENTS = [
-  { date:"2026-11-03", label:"Journal Club — Cam Zenger and Katie Choi", topic:null, slug:null },
-  { date:"2026-11-05", label:"Ali Sohail (away rotator), Ariel Lee", topic:null, slug:null },
-  { date:"2026-11-06", label:"Pathology: Appendix/Anus — Dr. Bao", topic:"Appendix and Anus Pathology", slug:"appendix-and-anus-pathology" },
-  { date:"2026-11-10", label:"Portal Hypertension: Pathophysiology & Pharmacology — Arvin Tan", topic:"Portal Hypertension", slug:"portal-hypertension" },
-  { date:"2026-11-12", label:"Juliana Provencio (PGY3), Ali Badaoui (PGY3)", topic:null, slug:null },
-  { date:"2026-11-13", label:"Pathology: Quiz — Dr. Bao", topic:null, slug:null },
-  { date:"2026-11-17", label:"IBD Journal Club — fellows and papers TBD", topic:null, slug:null },
-  { date:"2026-11-19", label:"Praveen Wickremasinghe (PGY3), Colleen Boyle (Navy)", topic:null, slug:null },
-  { date:"2026-11-20", label:"Cirrhosis 101 — Julio Gutierrez", topic:"Cirrhosis", slug:"cirrhosis-101" },
-  { date:"2026-11-24", label:"Post-AASLD Update — Paul Pockros", topic:"Post-AASLD Update", slug:"post-aasld-update", resourceSearchDeferred:true },
-  { date:"2026-11-26", label:"Thanksgiving", topic:null, slug:null },
-  { date:"2026-11-27", label:"No conference (Thanksgiving)", topic:null, slug:null },
+  { date:"2026-12-01", label:"Shoujit Banerjee — MASH/MASLD", topic:"MASH/MASLD", slug:"mash-masld" },
+  { date:"2026-12-03", label:"Dr. Hunt, Dr. Duong (R)", topic:null, slug:null },
+  { date:"2026-12-04", label:"Jill Lane — Acute Liver Failure", topic:"Acute Liver Failure", slug:"acute-liver-failure" },
+  { date:"2026-12-08", label:"Sameer Bhalla — Guyana recap", topic:"Guyana recap", slug:"guyana-recap", resourceSearchDeferred:true },
+  { date:"2026-12-10", label:"CCC Meeting", topic:null, slug:null },
+  { date:"2026-12-11", label:"Walt Coyle — GI Tract Cancers and Screening", topic:"GI Tract Cancers and Screening", slug:"gi-tract-cancers-screening" },
+  { date:"2026-12-15", label:"Liver Board Review", topic:"Liver Board Review", slug:"liver-board-review", resourceSearchDeferred:true },
+  { date:"2026-12-17", label:"Surg Path: Pending", topic:null, slug:null },
+  { date:"2026-12-18", label:"Fellow Research/QI Update", topic:"Fellow Research/QI Update", slug:"fellow-research-qi-update", resourceSearchDeferred:true },
+  { date:"2026-12-22", label:"No conference — winter holidays", topic:null, slug:null },
+  { date:"2026-12-24", label:"No surg-path (Holiday)", topic:null, slug:null },
+  { date:"2026-12-25", label:"No conference — winter holidays", topic:null, slug:null },
+  { date:"2026-12-29", label:"No conference — winter holidays", topic:null, slug:null },
 ];
 
 export const RESOURCE_TOPICS = CALENDAR_EVENTS
