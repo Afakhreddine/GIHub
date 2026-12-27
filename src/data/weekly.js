@@ -343,12 +343,12 @@ const weekly = [
   {
     "type": "Research",
     "impactLevel": "High Impact",
-    "multiSource": false,
+    "multiSource": true,
     "date": "Dec 16, 2026",
     "topic": "Crohn's Disease / Perioperative Therapy",
     "title": "Preoperative advanced therapy not linked to more Crohn surgical complications",
     "authors": "",
-    "source": "healio.com / Journal of the American College of Surgeons",
+    "source": "healio.com / news.gastro.org / Journal of the American College of Surgeons",
     "summary": "In a weighted 1,150-patient cohort, anastomotic leak or organ-space infection after elective Crohn surgery occurred in 2.43% with preoperative advanced therapy versus 6.46% without it (RR 0.38, 95% CI 0.19-0.75), with no increase in other reported wound complications. The data support perioperative safety but cannot prove protection because treatment was nonrandomized, residual confounding is likely, and drug-specific adjusted analyses were underpowered. Source verified; AI-assisted summary requires human review before merge.",
     "url": "https://www.healio.com/news/gastroenterology/20261215/biologic-use-before-crohns-surgery-may-lower-risk-for-feared-postsurgical-complications",
     "studyUrl": "https://doi.org/10.1097/XCS.0000000000002287"
@@ -404,6 +404,58 @@ const weekly = [
     "summary": "In a controlled 109-adolescent study, a six-session virtual biofeedback-enhanced CBT program improved self-reported physical functioning by 5.25 points and parent-reported emotional functioning by 6.74 points. The small mixed IBD/IBS sample, unequal groups, subjective outcomes, and absent disease-activity or long-term data support adjunctive behavioral care rather than replacement of disease-directed therapy. Source verified; AI-assisted summary requires human review before merge.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41486461/",
     "studyUrl": "https://pubmed.ncbi.nlm.nih.gov/41486461/"
+  },
+  {
+    "type": "Research",
+    "impactLevel": "High Impact",
+    "multiSource": false,
+    "date": "Dec 23, 2026",
+    "topic": "IBD / Treat-to-Target",
+    "title": "Early histological remission in IBD tied to fewer treatment failures",
+    "authors": "",
+    "source": "news.gastro.org / Journal of Crohn's and Colitis",
+    "summary": "In a 14,019-patient Swedish cohort, persistent inflammation on biopsy within 1-12 months of IBD diagnosis was associated with higher treatment-failure risk (adjusted HR 1.47) and colorectal-cancer risk (adjusted HR 1.65); failure occurred in 63% versus 49%, and CRC incidence was 1.65 versus 0.91 per 1,000 person-years. Persistent microscopic inflammation should prompt contextual reassessment, but observational design, biopsy selection, and absent endoscopic and biomarker data do not establish histological remission as a mandatory independent target. Source verified; AI-assisted summary requires human review before merge.",
+    "url": "https://news.gastro.org/issues/2026/december-2026/early-histological-remission-in-ibd-tied-to-fewer-treatment-failures/",
+    "studyUrl": "https://doi.org/10.1093/ecco-jcc/jjag195"
+  },
+  {
+    "type": "Research",
+    "impactLevel": "Noteworthy",
+    "multiSource": false,
+    "date": "Dec 22, 2026",
+    "topic": "Colorectal Cancer Prevention / Genetic Risk",
+    "title": "Healthy lifestyle linked to lower CRC risk across inherited-risk groups",
+    "authors": "",
+    "source": "healio.com / Cancer",
+    "summary": "Among 59,280 PLCO participants with 1,052 CRC cases over a median 18 years, risk rose with polygenic risk (HR 1.51 per SD), while healthier E-scores (HR 0.81) and WCRF/AICR scores (HR 0.92) were associated with lower risk. The findings reinforce lifestyle counseling across inherited-risk groups, but observational questionnaire data, response bias, and restriction to European ancestry do not validate clinical use of the polygenic score. Source verified; AI-assisted summary requires human review before merge.",
+    "url": "https://www.healio.com/news/gastroenterology/20261221/people-with-high-genetic-risk-unhealthy-lifestyle-most-vulnerable-to-developing-crc",
+    "studyUrl": "https://pubmed.ncbi.nlm.nih.gov/43145961/"
+  },
+  {
+    "type": "Research",
+    "impactLevel": "Noteworthy",
+    "multiSource": false,
+    "date": "Dec 25, 2026",
+    "topic": "Colorectal Surgery / Remote Monitoring",
+    "title": "Virtual hospital pathway shortened inpatient stay after colorectal surgery",
+    "authors": "",
+    "source": "gastroendonews.com / ASCRS 2026 abstract",
+    "summary": "In a prospective pilot, selected virtual-hospital patients had a median inpatient stay of 2 versus 5 days in 42 matched colorectal-cancer pairs (P<.001); overall readmission was 7% versus 16.1%, and 95% of survey respondents preferred virtual recovery. The pathway may support carefully selected early discharge, but nonrandomized controls, stringent eligibility, an unpublished conference report, and a 41% survey response rate limit safety and scalability conclusions. Source verified; AI-assisted summary requires human review before merge.",
+    "url": "https://www.gastroendonews.com/Digital-GI/Article/12-26/Virtual-Hospital-Shows-Promise-in-Colorectal-Surgery-Care/82476",
+    "studyUrl": ""
+  },
+  {
+    "type": "Research",
+    "impactLevel": "Noteworthy",
+    "multiSource": false,
+    "date": "Dec 24, 2026",
+    "topic": "Functional Dyspepsia",
+    "title": "Ginger-based interventions improved functional dyspepsia symptoms in small meta-analysis",
+    "authors": "",
+    "source": "gastroendonews.com / ACG 2026 abstract",
+    "summary": "Across two pooled trials in a four-trial, 267-patient meta-analysis, four-week global functional-dyspepsia symptom response was 84.3% with ginger-based therapy versus 43.5% with placebo (RR 1.93, 95% CI 1.49-2.49), without a significant adverse-event difference. Ginger may be a low-risk adjunct for selected patients, but the small heterogeneous evidence base and uncertain formulation, dose, durability, and peer-reviewed details do not establish a standard regimen. Source verified; AI-assisted summary requires human review before merge.",
+    "url": "https://www.gastroendonews.com/From-the-Experts/Article/12-26/Ginger-for-Functional-Dyspepsia-Symptoms/82456",
+    "studyUrl": ""
   }
 ];
 
